@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPSC Indian Polity &amp; Governance PYQ Quiz (Q1–Q300, 1995–2026)</title>
+<style>
+  :root {
+    --navy-900: #0f172a;
+    --navy-800: #1e293b;
+    --navy-700: #334155;
+    --amber-600: #d97706;
+    --amber-500: #f59e0b;
+    --amber-100: #fef3c7;
+    --amber-50: #fffbeb;
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --green-500: #10b981;
+    --green-600: #059669;
+    --green-50: #ecfdf5;
+    --green-200: #a7f3d0;
+    --red-500: #ef4444;
+    --red-600: #dc2626;
+    --red-50: #fef2f2;
+    --red-200: #fecaca;
+    --purple-600: #9333ea;
+    --purple-700: #7e22ce;
+    --purple-100: #f3e8ff;
+    --purple-50: #faf5ff;
+    --indigo-600: #4f46e5;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: var(--navy-900);
+    color: #ffffff;
+    border-bottom: 3px solid var(--amber-600);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.18);
+  }
+  .header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand h1 { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em; }
+  .brand h1 span { color: var(--amber-500); }
+  .brand p { font-size: 0.74rem; color: #cbd5e1; margin-top: 2px; }
+  .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .save-pill {
+    font-size: 0.74rem;
+    background: var(--navy-800);
+    border: 1px solid #334155;
+    color: #fde68a;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .save-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-500); display: inline-block; }
+
+  button { font-family: inherit; cursor: pointer; border: none; transition: all 0.16s ease; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn-amber { background: var(--amber-600); color: #fff; }
+  .btn-amber:hover:not(:disabled) { background: #b45309; }
+  .btn-red { background: var(--red-500); color: #fff; }
+  .btn-red:hover:not(:disabled) { background: var(--red-600); }
+  .btn-navy { background: var(--navy-800); color: #fff; }
+  .btn-navy:hover:not(:disabled) { background: var(--navy-900); }
+  .btn-light { background: #f1f5f9; color: var(--navy-800); border: 1px solid var(--border); }
+  .btn-light:hover:not(:disabled) { background: #e2e8f0; }
+  .btn-clear { background: #fff; color: var(--navy-700); border: 1px solid #cbd5e1; }
+  .btn-clear:hover:not(:disabled) { background: var(--red-50); color: var(--red-600); border-color: var(--red-500); }
+  .btn-review { background: var(--purple-50); color: var(--purple-600); border: 1.5px solid #d8b4fe; }
+  .btn-review:hover:not(:disabled) { background: var(--purple-100); border-color: var(--purple-600); }
+  .btn-review.is-marked { background: var(--purple-600); color: #fff; border-color: var(--purple-600); }
+
+  main { max-width: 1280px; width: 100%; margin: 0 auto; padding: 20px 16px 32px; flex: 1; }
+  .tabs { display: flex; gap: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+  .tab-btn {
+    background: transparent;
+    padding: 0 2px 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--muted);
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+  }
+  .tab-btn:hover { color: var(--navy-900); }
+  .tab-btn.active { color: var(--navy-900); font-weight: 700; border-bottom-color: var(--amber-600); }
+
+  .quiz-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+  @media (min-width: 1024px) { .quiz-layout { grid-template-columns: 1fr 340px; } }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  .filters-card { margin-bottom: 18px; }
+  .filters-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+  @media (min-width: 640px) { .filters-grid { grid-template-columns: 2fr 1fr; } }
+  label.field-label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  select {
+    width: 100%;
+    padding: 9px 12px;
+    font-size: 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+  }
+  select:focus { border-color: var(--amber-600); box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.18); }
+
+  .stats-strip {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+  @media (max-width: 640px) { .stats-strip { grid-template-columns: repeat(3, 1fr); } }
+  .stat-item .label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+  .stat-item .val { font-size: 1.05rem; font-weight: 800; margin-top: 2px; }
+  .c-navy { color: var(--navy-900); }
+  .c-green { color: var(--green-500); }
+  .c-red { color: var(--red-500); }
+  .c-amber { color: var(--amber-600); }
+  .c-purple { color: var(--purple-600); }
+
+  .q-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
+  .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .badge { font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; display: inline-block; }
+  .badge-ch { background: var(--navy-800); color: #fff; }
+  .badge-yr { background: var(--amber-100); color: #92400e; border: 1px solid #fcd34d; }
+  .badge-prov { background: var(--amber-500); color: #fff; font-weight: 700; }
+  .badge-disp { background: #64748b; color: #fff; font-weight: 700; }
+  .badge-drop { background: #334155; color: #fde68a; font-weight: 700; }
+  .badge-review { background: var(--purple-600); color: #fff; font-weight: 700; }
+  .q-counter { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+
+  .q-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--navy-900);
+    white-space: pre-line;
+    margin-bottom: 18px;
+    line-height: 1.62;
+  }
+
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    padding: 13px 14px;
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    background: #fff;
+    color: var(--navy-900);
+    font-size: 0.92rem;
+    font-weight: 500;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--amber-500); background: var(--amber-50); transform: translateY(-1px); }
+  .opt-key {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: var(--navy-700);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .opt-btn.correct { background: var(--green-50); border-color: var(--green-500); color: #064e3b; }
+  .opt-btn.correct .opt-key { background: var(--green-500); color: #fff; }
+  .opt-btn.wrong { background: var(--red-50); border-color: var(--red-500); color: #7f1d1d; }
+  .opt-btn.wrong .opt-key { background: var(--red-500); color: #fff; }
+  .opt-btn.dimmed { background: #f8fafc; border-color: var(--border); color: #94a3b8; }
+
+  .feedback { margin-top: 16px; padding: 12px 14px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; border: 1px solid transparent; }
+  .feedback.ok { background: var(--green-50); border-color: var(--green-200); color: #065f46; }
+  .feedback.bad { background: var(--red-50); border-color: var(--red-200); color: #991b1b; }
+  .feedback.drop { background: var(--amber-50); border-color: #fcd34d; color: #92400e; }
+
+  .exp-box {
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--amber-50);
+    border: 1px solid #fde68a;
+    font-size: 0.88rem;
+    color: #334155;
+    line-height: 1.65;
+    white-space: pre-line;
+  }
+  .exp-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #b45309; margin-bottom: 6px; }
+
+  .q-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .q-nav-mid { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .shortcuts-hint { text-align: center; font-size: 0.72rem; color: #94a3b8; margin-top: 10px; }
+  kbd { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.7rem; color: var(--navy-700); font-family: inherit; }
+
+  .palette-aside { position: sticky; top: 88px; }
+  .palette-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .palette-head h3 { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+  .palette-toggle { background: #f1f5f9; color: var(--navy-800); border: 1px solid var(--border); font-size: 0.72rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+  .palette-toggle:hover { background: #e2e8f0; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.72rem;
+    color: var(--muted);
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .legend i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; vertical-align: middle; margin-right: 4px; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+    gap: 6px;
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 3px;
+  }
+  .pal-btn {
+    position: relative;
+    height: 32px;
+    border-radius: 7px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: #e2e8f0;
+    color: var(--navy-700);
+    border: 1px solid #cbd5e1;
+  }
+  .pal-btn:hover { background: #cbd5e1; }
+  .pal-btn.p-ok { background: var(--green-500); color: #fff; border-color: var(--green-600); }
+  .pal-btn.p-bad { background: var(--red-500); color: #fff; border-color: var(--red-600); }
+  .pal-btn.p-drop { background: var(--amber-600); color: #fff; border-color: #b45309; }
+  .pal-btn.p-marked { border: 2px solid var(--purple-600); box-shadow: inset 0 0 0 1px rgba(147, 51, 234, 0.25); }
+  .pal-btn.p-marked::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--purple-600);
+    border: 1.5px solid #fff;
+  }
+  .pal-btn.p-active { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--indigo-600); z-index: 2; }
+
+  .analysis-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+  @media (min-width: 768px) { .analysis-cards { grid-template-columns: repeat(6, 1fr); } }
+  .an-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+  .an-card .lbl { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+  .an-card .num { font-size: 1.6rem; font-weight: 800; margin-top: 4px; }
+
+  .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  .table-head-bar {
+    background: var(--navy-900);
+    color: #fff;
+    padding: 14px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .table-head-bar h2 { font-size: 0.98rem; font-weight: 700; }
+  .scroll-x { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #f1f5f9; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--navy-700); }
+  td.center, th.center { text-align: center; }
+  tr:hover td { background: #f8fafc; }
+  .prog-track { width: 140px; height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+
+  .empty { text-align: center; padding: 36px 16px; }
+  .empty h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .empty p { font-size: 0.86rem; color: var(--muted); margin-bottom: 14px; }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 50;
+  }
+  .modal-box {
+    background: #fff;
+    border-radius: 16px;
+    max-width: 420px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+  }
+  .modal-box h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
+  .modal-box p { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; line-height: 1.5; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+  .hidden { display: none !important; }
+  footer { background: #fff; border-top: 1px solid var(--border); padding: 14px 16px; text-align: center; font-size: 0.75rem; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <h1>UPSC Indian Polity &amp; Governance <span>PYQ Quiz (Q1–Q300)</span></h1>
+      <p>1995 – 2026 &bull; Chapters 01–15 &bull; Auto-Save &amp; Mark for Review</p>
+    </div>
+    <div class="header-actions">
+      <span id="saveStatus" class="save-pill"><span class="save-dot"></span> Saved locally</span>
+      <button class="btn btn-amber" onclick="openResetModal('category')">Reattempt Category</button>
+      <button class="btn btn-red" onclick="openResetModal('all')">Reattempt Full Quiz</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="tabs">
+    <button id="tab-quiz" class="tab-btn active" onclick="switchTab('quiz')">Quiz Arena</button>
+    <button id="tab-analysis" class="tab-btn" onclick="switchTab('analysis')">Detailed Analysis</button>
+  </div>
+
+  <section id="section-quiz" class="quiz-layout">
+    <div>
+      <div class="card filters-card">
+        <div class="filters-grid">
+          <div>
+            <label class="field-label" for="categorySelect">Filter by Chapter / Category</label>
+            <select id="categorySelect" onchange="filterQuestions()">
+              <option value="All">All Chapters (300 Questions)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="statusSelect">Status Filter</label>
+            <select id="statusSelect" onchange="filterQuestions()">
+              <option value="All">All</option>
+              <option value="Unattempted">Unattempted</option>
+              <option value="Attempted">Attempted</option>
+              <option value="Correct">Correct</option>
+              <option value="Incorrect">Incorrect</option>
+              <option value="Marked">Marked for Review</option>
+            </select>
+          </div>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-item"><div class="label">Matching</div><div id="stat-total" class="val c-navy">300</div></div>
+          <div class="stat-item"><div class="label">Attempted</div><div id="stat-answered" class="val c-navy">0/300</div></div>
+          <div class="stat-item"><div class="label">Correct</div><div id="stat-correct" class="val c-green">0</div></div>
+          <div class="stat-item"><div class="label">Incorrect</div><div id="stat-wrong" class="val c-red">0</div></div>
+          <div class="stat-item"><div class="label">Marked</div><div id="stat-marked" class="val c-purple">0</div></div>
+          <div class="stat-item"><div class="label">Accuracy</div><div id="stat-accuracy" class="val c-amber">0%</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div id="empty-state" class="empty hidden">
+          <h3>No questions match this filter</h3>
+          <p>Switch the status filter back to "All" or choose another chapter.</p>
+          <button class="btn btn-navy" onclick="resetFilters()">Show All Questions</button>
+        </div>
+
+        <div id="active-question">
+          <div class="q-meta">
+            <div class="badges">
+              <span id="q-category" class="badge badge-ch">Chapter</span>
+              <span id="q-year" class="badge badge-yr">Year</span>
+              <span id="q-provisional" class="badge badge-prov hidden">Provisional 2026 Key</span>
+              <span id="q-disputed" class="badge badge-disp hidden">Disputed Key</span>
+              <span id="q-dropped" class="badge badge-drop hidden">Dropped by UPSC</span>
+              <span id="q-review-badge" class="badge badge-review hidden">&#9733; Marked for Review</span>
+            </div>
+            <span id="q-counter" class="q-counter">Q1 (1 of 300)</span>
+          </div>
+
+          <div id="q-text" class="q-text"></div>
+          <div id="options-container" class="options"></div>
+          <div id="feedback-banner" class="feedback hidden"></div>
+          <div id="explanation-box" class="exp-box hidden">
+            <div class="exp-title">Explanation (From PDF Answer Key)</div>
+            <div id="explanation-text"></div>
+          </div>
+
+          <div class="q-nav">
+            <button id="btn-prev" class="btn btn-light" onclick="prevQuestion()">&larr; Previous</button>
+            <div class="q-nav-mid">
+              <button id="btn-review" class="btn btn-review" onclick="toggleMarkReview()">&#9734; Mark for Review</button>
+              <button id="btn-clear" class="btn btn-clear" onclick="clearCurrentOption()">Clear Option</button>
+            </div>
+            <button id="btn-next" class="btn btn-navy" onclick="nextQuestion()">Next &rarr;</button>
+          </div>
+          <p class="shortcuts-hint">
+            Shortcuts: <kbd>1</kbd>–<kbd>4</kbd> or <kbd>A</kbd>–<kbd>D</kbd> select &bull; <kbd>M</kbd> mark for review &bull; <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> navigate
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="palette-aside">
+      <div class="card">
+        <div class="palette-head">
+          <h3>Question Palette (1–300)</h3>
+          <button id="palette-toggle-btn" class="palette-toggle" onclick="togglePalette()">Hide</button>
+        </div>
+        <div id="palette-body">
+          <div class="legend">
+            <span><i style="background:#10b981;"></i>Correct</span>
+            <span><i style="background:#ef4444;"></i>Incorrect</span>
+            <span><i style="background:#e2e8f0;border:1px solid #cbd5e1;"></i>Unattempted</span>
+            <span><i style="background:#9333ea;border-radius:50%;"></i>Marked</span>
+          </div>
+          <div id="palette-container" class="palette-grid"></div>
+          <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+            <button style="background:none;color:var(--purple-600);font-weight:700;font-size:0.78rem;" onclick="showMarkedOnly()">Review Marked &rarr;</button>
+            <button style="background:none;color:var(--amber-600);font-weight:700;font-size:0.8rem;" onclick="switchTab('analysis')">Detailed Analysis &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="section-analysis" class="hidden">
+    <div class="analysis-cards">
+      <div class="an-card"><div class="lbl">Total</div><div id="an-total" class="num c-navy">300</div></div>
+      <div class="an-card"><div class="lbl">Attempted</div><div id="an-attempted" class="num c-navy">0</div></div>
+      <div class="an-card"><div class="lbl">Correct</div><div id="an-correct" class="num c-green">0</div></div>
+      <div class="an-card"><div class="lbl">Incorrect</div><div id="an-wrong" class="num c-red">0</div></div>
+      <div class="an-card"><div class="lbl">Marked</div><div id="an-marked" class="num c-purple">0</div></div>
+      <div class="an-card"><div class="lbl">Accuracy %</div><div id="an-accuracy" class="num c-amber">0%</div></div>
+    </div>
+
+    <div class="table-wrap">
+      <div class="table-head-bar">
+        <h2>Chapter-wise Performance Breakdown (Chapters 01–15)</h2>
+        <button class="btn btn-red" onclick="openResetModal('all')">Reattempt Full Quiz</button>
+      </div>
+      <div class="scroll-x">
+        <table>
+          <thead>
+            <tr>
+              <th>Chapter / Category</th>
+              <th class="center">Total</th>
+              <th class="center">Attempted</th>
+              <th class="center">Correct</th>
+              <th class="center">Incorrect</th>
+              <th class="center">Marked</th>
+              <th class="center">Accuracy</th>
+              <th>Progress</th>
+            </tr>
+          </thead>
+          <tbody id="analysis-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="resetModal" class="modal-backdrop hidden">
+  <div class="modal-box">
+    <h3 id="modalTitle">Reattempt Quiz?</h3>
+    <p id="modalMessage">Are you sure you want to clear your saved answers and start fresh?</p>
+    <div class="modal-actions">
+      <button class="btn btn-light" onclick="closeResetModal()">Cancel</button>
+      <button class="btn btn-red" onclick="confirmReset()">Yes, Clear &amp; Reattempt</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  UPSC Prelims Indian Polity &amp; Governance PYQ Quiz (1995–2026) &bull; Q1–Q300 &bull; Auto-Saved Locally
+</footer>
+
+<script>
+const C = [
+  "Ch 01: Making of the Constitution, Salient Features & Preamble",
+  "Ch 02: Political Ideas & Constitutional Government",
+  "Ch 03: The Union, its Territory & Citizenship",
+  "Ch 04: Fundamental Rights",
+  "Ch 05: Directive Principles & Fundamental Duties",
+  "Ch 06: Amendment & the Basic Structure",
+  "Ch 07: Parliamentary & Federal System & Inter-State Relations",
+  "Ch 08: Centre-State Relations & Emergency Provisions",
+  "Ch 09: The President & the Vice-President",
+  "Ch 10: The Prime Minister, Council of Ministers & Union Government",
+  "Ch 11: Parliament I: Houses, Officers, Sessions & Devices",
+  "Ch 12: Parliament II: Law-Making, Budget, Privileges & Committees",
+  "Ch 13: The Supreme Court & Judicial Review",
+  "Ch 14: The Governor, Chief Minister & State Legislature",
+  "Ch 15: High Courts, Subordinate Courts, Tribunals & Legal Services"
+];
+
+const questions = [
+  // Ch 01 (Q1-Q21)
+  {id:1,year:"2026",provisional:true,category:C[0],q:"Consider the following statements with reference to the Constitution of India:\n1. There is no Article in the Constitution of India that specifies that the Constitution of India will be officially called the 'Constitution of India'.\n2. There is no Article in the Constitution of India that specifies that the Indian Independence Act, 1947 and the Government of India Act, 1935 stand repealed.\n3. There is no Article in the Constitution of India that mentions 26th January, 1950 as the date of the commencement of the Constitution of India.\nWhich one of the following conclusions based on the above statements is correct?",options:{a:"All three statements are correct.",b:"There is no correct statement.",c:"There are two correct statements that include statement 3.",d:"There is only one correct statement."},answer:"b",explanation:"All three statements are wrong; each fact is written into Part XXII of the Constitution.\n✗ Article 393 gives the short title: \"This Constitution may be called the Constitution of India.\"\n✗ Article 395 repeals the Indian Independence Act, 1947 and the Government of India Act, 1935, with the enactments amending the latter (the Abolition of Privy Council Jurisdiction Act, 1949 is kept alive).\n✗ Article 394 brings the remaining provisions into force on 26 January 1950, the day it calls the commencement of the Constitution.\nRemember: Articles 5-9, 60, 324, 366, 367, 379, 380, 388 and 391-394 came into force on 26 November 1949 itself."},
+  {id:2,year:"2024",category:C[0],q:"Which of the following statements are correct about the Constitution of India?\n1. Powers of the Municipalities are given in Part IX A of the Constitution.\n2. Emergency provisions are given in Part XVIII of the Constitution.\n3. Provisions related to the amendment of the Constitution are given in Part XX of the Constitution.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three statements are correct.\n✓ Part IXA (Articles 243P-243ZG), added by the 74th Amendment, 1992, deals with the Municipalities; Article 243W sets out their powers.\n✓ Part XVIII (Articles 352-360) contains the Emergency provisions.\n✓ Part XX has a single Article, 368, on the power of Parliament to amend the Constitution and the procedure for it.\nRemember: Part IX is the Panchayats, Part IXA the Municipalities and Part IXB (97th Amendment, 2011) the Co-operative Societies."},
+  {id:3,year:"2023",category:C[0],q:"Which one of the following statements best reflects the Chief purpose of the 'Constitution' of a country?",options:{a:"It determines the objective for the making of necessary laws.",b:"It enables the creation of political offices and a government.",c:"It defines and limits the powers of government.",d:"It secures social justice, social equality and social security."},answer:"c",explanation:"The chief purpose of a constitution is to set up the organs of government and, above all, to define and limit their powers, so that rulers act within rules the people have accepted. This idea of limited government is what makes a government constitutional. Guiding law-making (a), creating offices (b) and securing social justice (d) are things a constitution may also do, but they follow from or sit under this basic role of fixing and restraining power."},
+  {id:4,year:"2023",category:C[0],q:"Statement-I: The Constitution Day is celebrated on 26th November every year to promote constitutional values among citizens.\nStatement-II: On 26th November, 1949, the Constituent Assembly of India set up a Drafting Committee under the Chairmanship of Dr. B. R. Ambedkar to prepare a Draft Constitution of India.",options:{a:"Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",b:"Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",c:"Statement-I is correct but Statement-II is incorrect",d:"Statement-I is incorrect but Statement-II is correct"},answer:"c",explanation:"Statement-I is correct and Statement-II is incorrect.\n✓ Constitution Day (Samvidhan Divas) has been observed on 26 November since 2015 to promote constitutional values; the day was earlier marked as National Law Day.\n✗ The Drafting Committee under Dr B. R. Ambedkar was set up on 29 August 1947. On 26 November 1949 the Constituent Assembly adopted the Constitution, and that is why the day is celebrated."},
+  {id:5,year:"2021",category:C[0],q:"What was the exact constitutional status of India on 26th January, 1950?",options:{a:"A Democratic Republic",b:"A Sovereign Democratic Republic",c:"A Sovereign Secular Democratic Republic",d:"A Sovereign Socialist Secular Democratic Republic"},answer:"b",explanation:"On 26 January 1950 the Preamble declared India a Sovereign Democratic Republic. The words Socialist and Secular, along with \"integrity\", were added by the 42nd Amendment, 1976, which made the phrase \"Sovereign Socialist Secular Democratic Republic\"."},
+  {id:6,year:"2020",category:C[0],q:"Other than the Fundamental Rights, which parts of the Constitution of India reflect the principles and provisions of the Universal Declaration of Human Rights (1948)?\n1. Preamble  2. Directive Principles of State Policy  3. Fundamental Duties",options:{a:"1 and 2 only",b:"2 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"Besides Part III, all three parts echo the Universal Declaration of Human Rights (1948).\n✓ The Preamble promises justice, liberty, equality and dignity of the individual.\n✓ Directive Principles carry its economic and social rights (Articles 39, 41, 42, 43).\n✓ Fundamental Duties reflect Article 29 of the UDHR (duties to the community; e.g., Article 51A(e))."},
+  {id:7,year:"2020",category:C[0],q:"The Preamble to the Constitution of India is",options:{a:"a part of the Constitution but has no legal effect",b:"not a part of the Constitution and has no legal effect either",c:"a part of the Constitution and has the same legal effect as any other part",d:"a part of the Constitution but has no legal effect independently of other parts"},answer:"d",explanation:"In Berubari (1960) the SC said the Preamble was not part of the Constitution. It reversed this in Kesavananda Bharati (1973), reaffirmed in LIC of India (1995). It is a part of the Constitution and can be amended subject to basic structure, but is not justiciable and has no legal effect independently of other parts."},
+  {id:8,year:"2017",category:C[0],q:"Which one of the following objectives is not embodied in the Preamble to the Constitution of India?",options:{a:"Liberty of thought",b:"Economic liberty",c:"Liberty of expression",d:"Liberty of belief"},answer:"b",explanation:"The Preamble secures liberty of thought, expression, belief, faith and worship. Economic liberty is not among them; in the economic field the Preamble speaks of justice (social, economic and political)."},
+  {id:9,year:"2017",category:C[0],q:"The mind of the makers of the Constitution of India is reflected in which of the following?",options:{a:"The Preamble",b:"The Fundamental Rights",c:"The Directive Principles of State Policy",d:"The Fundamental Duties"},answer:"a",explanation:"The Preamble sums up the philosophy and objectives of the Constitution and is called the key to the minds of its makers. It grew out of Nehru's Objectives Resolution (13 Dec 1946)."},
+  {id:10,year:"2013",category:C[0],q:"'Economic Justice' as one of the objectives of the Indian Constitution has been provided in",options:{a:"the Preamble and the Fundamental Rights",b:"the Preamble and the Directive Principles of State Policy",c:"the Fundamental Rights and the Directive Principles of State Policy",d:"None of the above"},answer:"b",explanation:"Economic justice is promised in the Preamble and pursued through the Directive Principles (especially Articles 38 and 39)."},
+  {id:11,year:"2012",category:C[0],q:"Which provisions of the Constitution of India have a bearing on Education?\n1. DPSP  2. Rural and Urban Local Bodies  3. Fifth Schedule  4. Sixth Schedule  5. Seventh Schedule",options:{a:"1 and 2 only",b:"3, 4 and 5 only",c:"1, 2 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"d",explanation:"All five provisions bear on education: DPSP (Articles 41, 45, 46), 11th & 12th Schedules for local bodies, 5th Schedule (Tribes Advisory Council), 6th Schedule (district council primary schools), and 7th Schedule (Concurrent List entry 25 & Union List entries 63-66)."},
+  {id:12,year:"2012",category:C[0],q:"The distribution of powers between the Centre and the States in the Indian Constitution is based on the scheme provided in the",options:{a:"Morley-Minto Reforms, 1909",b:"Montagu-Chelmsford Act, 1919",c:"Government of India Act, 1935",d:"Indian Independence Act, 1947"},answer:"c",explanation:"The three lists of the Seventh Schedule follow the Federal, Provincial and Concurrent Lists of the Government of India Act, 1935."},
+  {id:13,year:"2005",category:C[0],q:"1. The Constitution of India has 20 parts.\n2. There are 390 Articles in the Constitution of India in all.\n3. Ninth, Tenth, Eleventh and Twelfth Schedules were added by Constitution (Amendment) Acts.",options:{a:"1 and 2",b:"2 only",c:"3 only",d:"1, 2 and 3"},answer:"c",explanation:"Only 3 is correct. Constitution was adopted with 22 Parts and 395 Articles. Schedules 9, 10, 11, 12 were added by the 1st, 52nd, 73rd and 74th Amendments."},
+  {id:14,year:"2005",category:C[0],q:"Who among the following was the Chairman of the Union Constitution Committee of the Constituent Assembly?",options:{a:"B. R. Ambedkar",b:"J. B. Kripalani",c:"Jawaharlal Nehru",d:"Alladi Krishnaswami Ayyar"},answer:"c",explanation:"Jawaharlal Nehru chaired the Union Constitution Committee, Union Powers Committee and States Committee."},
+  {id:15,year:"2004",category:C[0],q:"Which one of the following statements is correct?",options:{a:"The Constituent Assembly of India was elected by the Provincial Assemblies in the year 1946.",b:"Jawaharlal Nehru, M.A. Jinnah and Sardar Vallabhbhai Patel were members of the Constituent Assembly of India.",c:"The First Session of the Constituent Assembly of India was held in January, 1947.",d:"The Constitution of India was adopted on 26th January, 1950."},answer:"a",explanation:"Elected by Provincial Legislative Assemblies in July–August 1946 under the Cabinet Mission Plan. Jinnah never joined; first session was 9 Dec 1946; adopted on 26 Nov 1949."},
+  {id:16,year:"2003",category:C[0],q:"Match List I (Item) with List II (Country derived from):\nA. DPSP  B. Fundamental Rights  C. Concurrent List  D. Union of States with greater powers to Union\n1. Australia  2. Canada  3. Ireland  4. UK  5. USA",options:{a:"A-5, B-4, C-1, D-2",b:"A-3, B-5, C-2, D-1",c:"A-5, B-4, C-2, D-1",d:"A-3, B-5, C-1, D-2"},answer:"d",explanation:"DPSP: Ireland (3); Fundamental Rights: USA (5); Concurrent List: Australia (1); Union of States with strong Centre: Canada (2)."},
+  {id:17,year:"2002",category:C[0],q:"The members of the Constituent Assembly which drafted the Constitution of India were",options:{a:"nominated by the British Parliament",b:"nominated by the Governor General",c:"elected by the Legislative Assemblies of various provinces",d:"elected by the Indian National Congress and Muslim League"},answer:"c",explanation:"Indirectly elected by Provincial Legislative Assemblies by proportional representation (single transferable vote)."},
+  {id:18,year:"1997",category:C[0],q:"In the Preamble quotation, \"In our Constituent Assembly this 'X' do hereby adopt, enact and give to ourselves this Constitution.\" 'X' stands for:",options:{a:"twenty-sixth day of January, 1950",b:"twenty-sixth day of November, 1949",c:"twenty-sixth day of January, 1949",d:"None of the above"},answer:"b",explanation:"26th November 1949 is the date of adoption; 26th January 1950 is the date of commencement."},
+  {id:19,year:"1996",category:C[0],q:"Which one of the following first mooted the idea of a constituent assembly to frame a constitution for India?",options:{a:"Swaraj Party in 1934",b:"Congress Party in 1936",c:"Muslim League in 1942",d:"All Parties Conference in 1946"},answer:"a",explanation:"M. N. Roy mooted it in 1934, and the revived Swaraj Party (Ranchi, May 1934) resolved in favour of a Constituent Assembly."},
+  {id:20,year:"1996",category:C[0],q:"Assertion (A): The British sovereignty continued to exist in free India.\nReason (R): The British sovereign appointed the last Governor-General of free India.",options:{a:"Both A and R are true and R is the correct explanation of A",b:"Both A and R are true but R is not a correct explanation of A",c:"A is true but R is false",d:"A is false but R is true"},answer:"d",explanation:"A is false (Indian Independence Act, 1947 ended British sovereignty). R is true (King George VI formally appointed Mountbatten and C. Rajagopalachari on Indian advice)."},
+  {id:21,year:"1996",disputed:true,category:C[0],q:"B. R. Ambedkar was elected to the Constituent Assembly from",options:{a:"West Bengal",b:"the Bombay Presidency",c:"the then Madhya Bharat",d:"Punjab"},answer:"b",explanation:"Disputed key (answer b): First elected from undivided Bengal (1946), lost seat at Partition, then re-elected from Bombay Presidency (July 1947) in M. R. Jayakar's vacancy."},
+
+  // Ch 02 (Q22-Q40)
+  {id:22,year:"2021",category:C[1],q:"Which one of the following best defines the term 'State'?",options:{a:"A community of persons permanently occupying a definite territory independent of external control and possessing an organized government",b:"A politically organized people of a definite territory possessing authority to govern them, maintain law and order, protect natural rights",c:"A number of persons living in a definite territory for a very long time with own culture, tradition and government",d:"A society permanently living in a definite territory with a central authority and an independent judiciary"},answer:"a",explanation:"Covers all four classical elements of a State: population, definite territory, government, and sovereignty (independence from external control)."},
+  {id:23,year:"2021",category:C[1],q:"Which one of the following factors constitutes the best safeguard of liberty in a liberal democracy?",options:{a:"A committed judiciary",b:"Centralization of powers",c:"Elected government",d:"Separation of powers"},answer:"d",explanation:"Separation of powers divides authority among legislature, executive, and judiciary so each checks the others."},
+  {id:24,year:"2021",category:C[1],q:"Constitutional government means",options:{a:"a representative government of a nation with federal structure",b:"a government whose Head enjoys nominal powers",c:"a government whose Head enjoys real powers",d:"a government limited by the terms of the Constitution"},answer:"d",explanation:"A constitutional government is one whose powers are defined and limited by the Constitution under the rule of law."},
+  {id:25,year:"2020",category:C[1],q:"A constitutional government by definition is a",options:{a:"government by legislature",b:"popular government",c:"multi-party government",d:"limited government"},answer:"d",explanation:"By definition a constitutional government is a limited government."},
+  {id:26,year:"2020",category:C[1],q:"One common agreement between Gandhism and Marxism is",options:{a:"the final goal of a stateless society",b:"class struggle",c:"abolition of private property",d:"economic determinism"},answer:"a",explanation:"Both envisage a stateless society as the final goal (Marx: withering away of State; Gandhi: enlightened anarchy)."},
+  {id:27,year:"2020",category:C[1],q:"In the context of India, which one of the following is the characteristic appropriate for bureaucracy?",options:{a:"An agency for widening the scope of parliamentary democracy",b:"An agency for strengthening the structure of federalism",c:"An agency for facilitating political stability and economic growth",d:"An agency for the implementation of public policy"},answer:"d",explanation:"The permanent civil service implements public policy made by the legislature and political executive."},
+  {id:28,year:"2019",category:C[1],q:"In the context of any country, which one of the following would be considered as part of its social capital?",options:{a:"The proportion of literates in the population",b:"The stock of its buildings, other infrastructure and machines",c:"The size of population in the working age group",d:"The level of mutual trust and harmony in the society"},answer:"d",explanation:"Social capital is the network of relationships, mutual trust, shared norms and harmony enabling cooperation."},
+  {id:29,year:"2019",category:C[1],q:"In the context of polity, which one of the following would you accept as the most appropriate definition of liberty?",options:{a:"Protection against the tyranny of political rulers",b:"Absence of restraint",c:"Opportunity to do whatever one likes",d:"Opportunity to develop oneself fully"},answer:"d",explanation:"Positive liberty means the opportunity and conditions to develop oneself fully."},
+  {id:30,year:"2018",category:C[1],q:"Which one of the following reflects the most appropriate relationship between law and liberty?",options:{a:"If there are more laws, there is less liberty.",b:"If there are no laws, there is no liberty.",c:"If there is liberty, laws have to be made by the people.",d:"If laws are changed too often, liberty is in danger."},answer:"b",explanation:"Laws restrain everyone equally and protect each person from interference; without laws there is no liberty."},
+  {id:31,year:"2018",category:C[1],q:"Main features of the 'Rule of Law':\n1. Limitation of powers  2. Equality before law  3. People's responsibility to the Government  4. Liberty and civil rights",options:{a:"1 and 3 only",b:"2 and 4 only",c:"1, 2 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 2, and 4 are features of the Rule of Law. Under Rule of Law, the government is answerable to the people/law, not vice versa."},
+  {id:32,year:"2017",category:C[1],q:"One of the implications of equality in society is the absence of",options:{a:"Privileges",b:"Restraints",c:"Competition",d:"Ideology"},answer:"a",explanation:"Equality means no special privileges by birth, caste, wealth or status."},
+  {id:33,year:"2017",category:C[1],q:"Which one of the following statements is correct?",options:{a:"Rights are claims of the State against the citizens.",b:"Rights are privileges which are incorporated in the Constitution of a State.",c:"Rights are claims of the citizens against the State.",d:"Rights are privileges of a few citizens against the many."},answer:"c",explanation:"Rights are claims of citizens against the State, recognised by society and protected by law."},
+  {id:34,year:"2017",category:C[1],q:"Democracy's superior virtue lies in the fact that it calls into activity",options:{a:"the intelligence and character of ordinary men and women.",b:"the methods for strengthening executive leadership.",c:"a superior individual with dynamism and vision.",d:"a band of dedicated party workers."},answer:"a",explanation:"Democracy develops ordinary citizens by involving them in elections, public discussion and self-government."},
+  {id:35,year:"2017",category:C[1],q:"In the context of India, which is the correct relationship between Rights and Duties?",options:{a:"Rights are correlative with Duties.",b:"Rights are personal and independent of society and Duties.",c:"Rights, not Duties, are important for personality advancement.",d:"Duties, not Rights, are important for stability of the State."},answer:"a",explanation:"Rights and duties are correlative; one person's right implies another's duty to respect it."},
+  {id:36,year:"2014",category:C[1],q:"A Constitutional Government is one which:\n1. places effective restrictions on individual liberty in the interest of State Authority\n2. places effective restrictions on the Authority of the State in the interest of individual liberty",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct: constitutional government limits State authority to protect individual liberty."},
+  {id:37,year:"2011",category:C[1],q:"Karl Marx explained the process of class struggle with the help of:",options:{a:"Empirical liberalism",b:"Existentialism",c:"Darwin's theory of evolution",d:"Dialectical materialism"},answer:"d",explanation:"Marx applied dialectical materialism (historical materialism) to explain economic class conflict."},
+  {id:38,year:"2006",category:C[1],q:"Who wrote The Communist Manifesto along with Karl Marx?",options:{a:"Emile Durkheim",b:"Friedrich Engels",c:"Robert Owen",d:"Max Weber"},answer:"b",explanation:"Karl Marx and Friedrich Engels published The Communist Manifesto in 1848."},
+  {id:39,year:"1997",category:C[1],q:"In which country is a no-confidence motion valid only when the legislature simultaneously elects a successor government?",options:{a:"France",b:"Germany",c:"Italy",d:"Portugal"},answer:"b",explanation:"Germany's Basic Law (Article 67) provides for a constructive vote of no confidence."},
+  {id:40,year:"1996",category:C[1],q:"Which form of political protest is derived from the name of the person who used it as a political weapon first?",options:{a:"Boycott",b:"Gherao",c:"Bandh",d:"Hartal"},answer:"a",explanation:"Named after Captain Charles Boycott, shunned by Irish tenants in 1880 during the Land War."},
+
+  // Ch 03 (Q41-Q48)
+  {id:41,year:"2025",category:C[2],q:"State : Description\nI. Arunachal Pradesh: Capital named after a fort, and has two National Parks\nII. Nagaland: Came into existence on the basis of a Constitutional Amendment Act\nIII. Tripura: Initially Part 'C' State, centrally administered in 1956, later full State\nHow many pairs are correctly matched?",options:{a:"Only one",b:"Only two",c:"All the three",d:"None"},answer:"c",explanation:"All three pairs are correct (Itanagar/Ita Fort, Namdapha & Mouling NPs; Nagaland Act + 13th Amendment 1962; Tripura Part C → UT 1956 → State 1972)."},
+  {id:42,year:"2021",category:C[2],q:"1. There is only one citizenship and one domicile.\n2. A citizen by birth only can become the Head of State.\n3. A foreigner once granted citizenship cannot be deprived of it under any circumstances.",options:{a:"1 only",b:"2 only",c:"1 and 3",d:"2 and 3"},answer:"a",explanation:"Only 1 is correct. Any Indian citizen (birth or naturalised) can be President; naturalised citizens can be deprived under Section 10, Citizenship Act 1955."},
+  {id:43,year:"2008",category:C[2],q:"Which was the Capital of Andhra State when it was made a separate State in 1953?",options:{a:"Guntur",b:"Kurnool",c:"Nellore",d:"Warangal"},answer:"b",explanation:"Kurnool was capital of Andhra State (1953–1956) before merging with Hyderabad State areas."},
+  {id:44,year:"2007",category:C[2],q:"Correct chronological order of formation as full States:",options:{a:"Sikkim - Arunachal Pradesh - Nagaland - Haryana",b:"Nagaland - Haryana - Sikkim - Arunachal Pradesh",c:"Sikkim - Haryana - Nagaland - Arunachal Pradesh",d:"Nagaland - Arunachal Pradesh - Sikkim - Haryana"},answer:"b",explanation:"Nagaland (1963) → Haryana (1966) → Sikkim (1975) → Arunachal Pradesh (1987)."},
+  {id:45,year:"2006",category:C[2],q:"Which pair is not correctly matched?",options:{a:"States Reorganization Act : Andhra Pradesh",b:"Treaty of Yandabu : Assam",c:"State of Bilaspur : Himachal Pradesh",d:"Year 1966 : Gujarat becomes a State"},answer:"d",explanation:"Gujarat became a State on 1 May 1960 (not 1966, which was Haryana)."},
+  {id:46,year:"2004",category:C[2],q:"1. Fourth general elections  2. Formation of Haryana  3. Mysore named Karnataka  4. Meghalaya & Tripura full States\nCorrect chronological order:",options:{a:"2-1-4-3",b:"4-3-2-1",c:"2-3-4-1",d:"4-1-2-3"},answer:"a",explanation:"Haryana (Nov 1966) → 4th general elections (Feb 1967) → Meghalaya & Tripura (Jan 1972) → Karnataka (Nov 1973)."},
+  {id:47,year:"2003",category:C[2],q:"Which schedule lists the names of states and specifies their territories?",options:{a:"First",b:"Second",c:"Third",d:"Fourth"},answer:"a",explanation:"First Schedule lists States, Union Territories, and their territories."},
+  {id:48,year:"2001",category:C[2],q:"If a new State of the Indian Union is to be created, which Schedule must be amended?",options:{a:"First",b:"Second",c:"Third",d:"Fifth"},answer:"a",explanation:"First Schedule (and Fourth Schedule for Rajya Sabha seats), via simple majority under Articles 2–4."},
+
+  // Ch 04 (Q49-Q74)
+  {id:49,year:"2026",provisional:true,category:C[3],q:"'X' said 'law' under Article 13 includes ordinances, orders, rules and regulations. 'Y' said it also includes custom or usage having the force of law, to which 'X' was not convinced. Select the correct conclusion:",options:{a:"'X' is correct including non-inclusion of custom.",b:"'Y' is not correct.",c:"Both 'X' and 'Y' are correct.",d:"The view of only 'Y' is correct."},answer:"d",explanation:"Provisional 2026 key: Article 13(3)(a) defines 'law' to include ordinances, orders, bye-laws, rules, regulations, notifications, AND custom or usage having the force of law. So only Y's view holds fully."},
+  {id:50,year:"2024",category:C[3],q:"Under which Article has the Supreme Court placed the Right to Privacy?",options:{a:"Article 15",b:"Article 16",c:"Article 19",d:"Article 21"},answer:"d",explanation:"In K. S. Puttaswamy (2017), a 9-judge bench unanimously placed Right to Privacy under Article 21."},
+  {id:51,year:"2023",category:C[3],q:"In essence, what does 'Due Process of Law' mean?",options:{a:"The principle of natural justice",b:"The procedure established by law",c:"Fair application of law",d:"Equality before law"},answer:"a",explanation:"UPSC's key gives (a): Due Process tests fairness/justness/reasonableness, resting on principles of natural justice."},
+  {id:52,year:"2023",category:C[3],q:"Statement-I: SC held reservation policies under Article 16(4) are limited by Article 335 for maintenance of efficiency of administration.\nStatement-II: Article 335 defines 'efficiency of administration'.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"c",explanation:"Statement I is correct (Indra Sawhney, M. Nagaraj). Article 335 does NOT define 'efficiency of administration'."},
+  {id:53,year:"2021",category:C[3],q:"'Right to Privacy' is protected under which Article?",options:{a:"Article 15",b:"Article 19",c:"Article 21",d:"Article 29"},answer:"c",explanation:"Protected under Article 21 (Puttaswamy judgment, 2017)."},
+  {id:54,year:"2021",category:C[3],q:"Legislation conferring unguided and uncontrolled discretionary power on the executive violates:",options:{a:"Article 14",b:"Article 28",c:"Article 32",d:"Article 44"},answer:"a",explanation:"Unguided discretion permits arbitrariness, violating Article 14 (equality before law)."},
+  {id:55,year:"2021",category:C[3],q:"What is the position of the Right to Property in India?",options:{a:"Legal right available to citizens only",b:"Legal right available to any person",c:"Fundamental Right available to citizens only",d:"Neither Fundamental Right nor legal right"},answer:"b",explanation:"Article 300A (inserted by 44th Amendment, 1978) makes it a constitutional/legal right available to ANY person."},
+  {id:56,year:"2020",category:C[3],q:"Protection against untouchability falls under:",options:{a:"Right against Exploitation",b:"Right to Freedom",c:"Right to Constitutional Remedies",d:"Right to Equality"},answer:"d",explanation:"Article 17 (abolition of untouchability) is under Right to Equality (Articles 14–18)."},
+  {id:57,year:"2019",category:C[3],q:"Which Article safeguards one's right to marry the person of one's choice?",options:{a:"Article 19",b:"Article 21",c:"Article 25",d:"Article 29"},answer:"b",explanation:"Shafin Jahan v. Asokan (2018, Hadiya case) placed it under Article 21."},
+  {id:58,year:"2018",category:C[3],q:"Right to Privacy as an intrinsic part of Right to Life and Personal Liberty is implied by:",options:{a:"Article 14 and 42nd Amendment",b:"Article 17 and DPSP",c:"Article 21 and the freedoms guaranteed in Part III",d:"Article 24 and 44th Amendment"},answer:"c",explanation:"Per Puttaswamy (2017), intrinsic to Article 21 and freedoms guaranteed in Part III."},
+  {id:59,year:"2017",category:C[3],q:"Envisaged by Right against Exploitation:\n1. Trafficking & forced labour  2. Untouchability  3. Minorities' interests  4. Children below 14 in factories/mines",options:{a:"1, 2 and 4 only",b:"2, 3 and 4 only",c:"1 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1 (Article 23) and 4 (Article 24). Untouchability is Art 17; minorities are Art 29–30."},
+  {id:60,year:"2012",category:C[3],q:"The National Green Tribunal Act, 2010 was enacted in consonance with:\n1. Healthy environment under Art 21  2. Grants under Art 275(1)  3. Gram Sabha under Art 243(A)",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only 1 (Article 21 right to healthy environment)."},
+  {id:61,year:"2011",category:C[3],q:"If a religious sect is given national minority status:\n1. Exclusive educational institutions  2. President automatically nominates representative to LS  3. Benefits from PM's 15-Point Programme",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 (Article 30) and 3. There is no automatic Lok Sabha nomination for minorities."},
+  {id:62,year:"2006",category:C[3],q:"1. Free/compulsory education (6–14 yrs) made FR by 76th Amendment.\n2. SSA seeks to provide computer education even in rural areas.\n3. Education included in Concurrent List by 42nd Amendment, 1976.",options:{a:"1, 2 and 3",b:"1 and 2 only",c:"2 and 3 only",d:"1 and 3 only"},answer:"c",explanation:"2 and 3 are correct. Article 21A was added by the 86th Amendment (2002), not 76th."},
+  {id:63,year:"2005",category:C[3],q:"1. Art 301 pertains to Right to Property.\n2. Right to Property is a legal right, not FR.\n3. Art 300A was inserted by Congress Govt via 44th Amendment.",options:{a:"2 only",b:"2 and 3",c:"1 and 3",d:"1, 2 and 3"},answer:"a",explanation:"Only 2 is correct. Property is Art 300A (not 301), inserted by Janata Party Govt (1978)."},
+  {id:64,year:"2004",category:C[3],q:"Match Article with Provision:\nA. Art 14  B. Art 15  C. Art 16  D. Art 17\n1. No discrimination  2. Equality before law  3. Untouchability abolished  4. Equality in public employment",options:{a:"A-2, B-4, C-1, D-3",b:"A-3, B-1, C-4, D-2",c:"A-2, B-1, C-4, D-3",d:"A-3, B-4, C-1, D-2"},answer:"c",explanation:"Art 14: (2); Art 15: (1); Art 16: (4); Art 17: (3)."},
+  {id:65,year:"2004",category:C[3],q:"Which Article bars employment of children below 14 in factories, mines or hazardous work?",options:{a:"Article 24",b:"Article 45",c:"Article 330",d:"Article 368"},answer:"a",explanation:"Article 24 under Right against Exploitation."},
+  {id:66,year:"2002",category:C[3],q:"Match Article with Provision:\nA. Art 16(2)  B. Art 29(2)  C. Art 30(1)  D. Art 31(1)\n1. Property deprivation by law  2. Public appointment non-discrimination  3. Minority educational institutions  4. Admission in State-aided institutions",options:{a:"A-2, B-4, C-3, D-1",b:"A-3, B-1, C-2, D-4",c:"A-2, B-1, C-3, D-4",d:"A-3, B-4, C-2, D-1"},answer:"a",explanation:"A-2, B-4, C-3, D-1."},
+  {id:67,year:"2002",category:C[3],q:"Which right was described by Dr. B. R. Ambedkar as the heart and soul of the Constitution?",options:{a:"Right to freedom of religion",b:"Right to property",c:"Right to equality",d:"Right to Constitutional remedies"},answer:"d",explanation:"Article 32 (Right to Constitutional Remedies)."},
+  {id:68,year:"2002",category:C[3],q:"In the Indian Constitution, the Right to Equality is granted by five Articles:",options:{a:"Article 16 to Article 20",b:"Article 15 to Article 19",c:"Article 14 to Article 18",d:"Article 13 to Article 17"},answer:"c",explanation:"Articles 14, 15, 16, 17, and 18."},
+  {id:69,year:"2001",category:C[3],q:"About minorities in India:\nI. Five notified (Muslims, Sikhs, Christians, Buddhists, Zoroastrians).\nII. NCM got statutory status in 1993.\nIII. Smallest religious minority is Zoroastrians.\nIV. Constitution recognises religious and linguistic minorities.",options:{a:"I and III",b:"I and IV",c:"II, III and IV",d:"I, II and IV"},answer:"d",explanation:"I, II, and IV (Jains added in 2014). Parsis are smallest among notified minorities, not all religious groups (e.g., Jews are smaller)."},
+  {id:70,year:"1999",category:C[3],q:"The Constitution of India recognises:",options:{a:"only religious minorities",b:"only linguistic minorities",c:"religious and linguistic minorities",d:"religious, linguistic and ethnic minorities"},answer:"c",explanation:"Article 30(1) recognises religious and linguistic minorities."},
+  {id:71,year:"1999",category:C[3],q:"A British citizen staying in India cannot claim Right to:",options:{a:"Freedom of trade and profession",b:"Equality before the Law",c:"Protection of life and personal liberty",d:"Freedom of religion"},answer:"a",explanation:"Article 19 freedoms (including 19(1)(g)) belong only to citizens. Arts 14, 21, 25 apply to all persons."},
+  {id:72,year:"1996",category:C[3],q:"No one can be compelled to sing the National Anthem since:\nI. Violates freedom of speech/expression.  II. Violates freedom of conscience/religion.  III. No legal provision obliges singing it.",options:{a:"I and II are correct",b:"II and III are correct",c:"I, II and III are correct",d:"None is correct"},answer:"c",explanation:"All three hold per Bijoe Emmanuel v. State of Kerala (1986)."},
+  {id:73,year:"1996",category:C[3],q:"A: The word 'minority' is not defined in the Constitution.\nR: The Minorities Commission is not a constitutional body.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"b",explanation:"Both are true, but R does not explain A."},
+  {id:74,year:"1995",category:C[3],q:"Prohibition of discrimination on grounds of religion, etc. (Article 15) is classifiable under:",options:{a:"Right to Freedom of Religion",b:"Right against Exploitation",c:"Cultural and Educational Rights",d:"Right to Equality"},answer:"d",explanation:"Article 15 is part of the Right to Equality (Articles 14–18)."},
+
+  // Ch 05 (Q75-Q98)
+  {id:75,year:"2025",category:C[4],q:"I. Separation of Judiciary from Executive : DPSP\nII. Valuing rich heritage of composite culture : Fundamental Duties\nIII. Prohibition of child employment (<14) in factories : Fundamental Rights\nHow many pairs are correctly matched?",options:{a:"Only one",b:"Only two",c:"All the three",d:"None"},answer:"c",explanation:"All three: Art 50 (DPSP), Art 51A(f) (FD), Art 24 (FR)."},
+  {id:76,year:"2021",category:C[4],q:"Under the Indian Constitution, concentration of wealth violates:",options:{a:"Right to Equality",b:"Directive Principles of State Policy",c:"Right to Freedom",d:"Concept of Welfare"},answer:"b",explanation:"Article 39(c) of the DPSP."},
+  {id:77,year:"2020",category:C[4],q:"In India, separation of judiciary from the executive is enjoined by:",options:{a:"Preamble",b:"a Directive Principle of State Policy",c:"Seventh Schedule",d:"conventional practice"},answer:"b",explanation:"Article 50 (Part IV, DPSP)."},
+  {id:78,year:"2020",category:C[4],q:"Which part of the Constitution declares the ideal of Welfare State?",options:{a:"Directive Principles of State Policy",b:"Fundamental Rights",c:"Preamble",d:"Seventh Schedule"},answer:"a",explanation:"Part IV (DPSP), especially Articles 38 and 39."},
+  {id:79,year:"2020",category:C[4],q:"Part IV provisions:\n1. Enforceable by courts.  2. Not enforceable by any court.  3. Principles to influence making of laws by the State.",options:{a:"1 only",b:"2 only",c:"1 and 3 only",d:"2 and 3 only"},answer:"d",explanation:"Per Article 37, DPSPs are non-enforceable by courts yet fundamental in governance and law-making."},
+  {id:80,year:"2018",category:C[4],q:"1. Under RTE Act, teacher eligibility set by State Council of Teacher Education.\n2. Primary class teachers must pass TET per NCTE guidelines.\n3. >90% teacher education institutions are directly under State Govts.",options:{a:"1 and 2",b:"2 only",c:"1 and 3",d:"3 only"},answer:"b",explanation:"Only 2 is correct. Qualifications are set by NCTE (central authority), and ~90% of institutions are private."},
+  {id:81,year:"2017",category:C[4],q:"Which principle was added to DPSP by the 42nd Amendment?",options:{a:"Equal pay for equal work",b:"Participation of workers in the management of industries",c:"Right to work, education and public assistance",d:"Securing living wage and humane work conditions"},answer:"b",explanation:"Article 43A (workers' participation in management of industries)."},
+  {id:82,year:"2017",category:C[4],q:"DPSPs constitute limitations upon:\n1. legislative function  2. executive function",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"DPSPs are positive directions/guidelines, not limitations (Fundamental Rights are limitations)."},
+  {id:83,year:"2017",category:C[4],q:"Fundamental Duties:\n1. Legislative process provided to enforce them.  2. Correlative to legal duties.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither: no constitutional enforcement procedure; they are civic/moral duties, not correlative to legal rights."},
+  {id:84,year:"2015",category:C[4],q:"1. DPSPs spell out socio-economic democracy.  2. Not enforceable by any court.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct."},
+  {id:85,year:"2015",category:C[4],q:"\"To uphold and protect the Sovereignty, Unity and Integrity of India\" is in:",options:{a:"Preamble",b:"DPSP",c:"Fundamental Rights",d:"Fundamental Duties"},answer:"d",explanation:"Article 51A(c) under Fundamental Duties."},
+  {id:86,year:"2015",category:C[4],q:"The ideal of 'Welfare State' is enshrined in:",options:{a:"Preamble",b:"Directive Principles of State Policy",c:"Fundamental Rights",d:"Seventh Schedule"},answer:"b",explanation:"Part IV (DPSP)."},
+  {id:87,year:"2014",category:C[4],q:"Promotion of international peace and security is included in:",options:{a:"Preamble",b:"Directive Principles of State Policy",c:"Fundamental Duties",d:"Ninth Schedule"},answer:"b",explanation:"Article 51 (DPSP)."},
+  {id:88,year:"2013",category:C[4],q:"Which are declared 'fundamental for the governance of the country'?",options:{a:"Fundamental Rights",b:"Fundamental Duties",c:"Directive Principles of State Policy",d:"Fundamental Rights and Fundamental Duties"},answer:"c",explanation:"Article 37 declares DPSPs fundamental in the governance of the country."},
+  {id:89,year:"2012",category:C[4],q:"Which are Gandhian Principles in DPSP?\n1. Uniform civil code  2. Organizing village Panchayats  3. Promoting cottage industries  4. Workers' leisure/cultural opportunities",options:{a:"1, 2 and 4 only",b:"2 and 3 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"2 (Art 40) and 3 (Art 43) are Gandhian."},
+  {id:90,year:"2012",category:C[4],q:"Which are Fundamental Duties?\n1. Composite culture heritage  2. Protect weaker sections from social injustice  3. Scientific temper  4. Strive towards excellence",options:{a:"1 and 2 only",b:"2 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 3, 4 (Art 51A f, h, j). Protecting weaker sections is Art 46 (DPSP)."},
+  {id:91,year:"2011",category:C[4],q:"Which one of the following is NOT a fundamental duty?",options:{a:"To vote in public elections",b:"To develop scientific temper",c:"To safeguard public property",d:"To abide by the Constitution"},answer:"a",explanation:"Voting is not among the 11 Fundamental Duties in Article 51A."},
+  {id:92,year:"2010",category:C[4],q:"Which provision is fulfilled by the National Social Assistance Programme (NSAP)?\n1. FR  2. FD  3. DPSP",options:{a:"1 only",b:"3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"Fulfills Article 41 (DPSP: public assistance in old age, sickness, disablement)."},
+  {id:93,year:"2010",category:C[4],q:"The 'Instrument of Instructions' in GoI Act 1935 were incorporated in 1950 as:",options:{a:"Fundamental Rights",b:"Directive Principles of State Policy",c:"Extent of executive power of State",d:"Conduct of business of GoI"},answer:"b",explanation:"Directive Principles of State Policy."},
+  {id:94,year:"2008",category:C[4],q:"Included in DPSP:\n1. Prohibition of traffic in human beings/forced labour  2. Prohibition of intoxicating drinks/drugs except medicinal purposes",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Art 47). Trafficking/forced labour is Art 23 (FR)."},
+  {id:95,year:"2006",category:C[4],q:"1. No provision for equal pay for equal work.\n2. Constitution does not define backward classes.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct. Equal pay is in Article 39(d)."},
+  {id:96,year:"2002",category:C[4],q:"The purpose of DPSP is to establish:",options:{a:"political democracy",b:"social democracy",c:"Gandhian democracy",d:"social and economic democracy"},answer:"d",explanation:"Social and economic democracy."},
+  {id:97,year:"2002",category:C[4],q:"Which Article deals with promotion of international peace and security?",options:{a:"51",b:"48 A",c:"43 A",d:"41"},answer:"a",explanation:"Article 51."},
+  {id:98,year:"1995",category:C[4],q:"In which State was it legally possible for a Hindu male (in rare customary cases) and illegal for a Muslim male to have more than one wife?",options:{a:"Nagaland",b:"Mizoram",c:"Goa",d:"Arunachal Pradesh"},answer:"c",explanation:"Goa's Portuguese Civil Code of 1867 & Code of Gentile Hindu Usages (1880)."},
+
+  // Ch 06 (Q99-Q118)
+  {id:99,year:"2025",category:C[5],q:"Subjects requiring ratification by ≥50% State Legislatures under Article 368:\nI. List I-Union List  II. Extent of executive power of a State  III. Conditions of Governor's office",options:{a:"I and II only",b:"II and III only",c:"I and III only",d:"I, II and III"},answer:"a",explanation:"I and II fall under the proviso to Article 368(2). Article 158 (Governor's office conditions) does not."},
+  {id:100,year:"2024",category:C[5],q:"As per Article 368, Parliament may amend the Constitution by:\n1. Addition  2. Variation  3. Repeal",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three modes are expressly listed in Article 368(1)."},
+  {id:101,year:"2023",dropped:true,category:C[5],q:"Which Constitutional Amendment was widely believed to overcome judicial interpretations of Fundamental Rights?",options:{a:"1st Amendment",b:"42nd Amendment",c:"44th Amendment",d:"86th Amendment"},answer:null,explanation:"Dropped by UPSC from its final key (both 1st and 42nd Amendments sought to override judicial readings of FRs)."},
+  {id:102,year:"2022",category:C[5],q:"1. Amendment Bill needs prior President recommendation.\n2. Obligatory for President to give assent.\n3. Special majority in both Houses; no joint sitting.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3 are correct. No prior presidential recommendation is needed."},
+  {id:103,year:"2020",category:C[5],q:"1. Constitution defines 'basic structure' as federalism, secularism, FRs and democracy.\n2. Constitution provides for 'judicial review' to safeguard liberties.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither 'basic structure' nor 'judicial review' is explicitly defined/mentioned in the text of the Constitution."},
+  {id:104,year:"2019",category:C[5],q:"1. 44th Amendment placed PM's election beyond judicial review.\n2. SC struck down 99th Amendment as violating judicial independence.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct (NJAC struck down, 2015). 39th Amendment inserted Art 329A; 44th repealed it."},
+  {id:105,year:"2018",category:C[5],q:"The Ninth Schedule was introduced during the prime ministership of:",options:{a:"Jawaharlal Nehru",b:"Lal Bahadur Shastri",c:"Indira Gandhi",d:"Morarji Desai"},answer:"a",explanation:"First Amendment, 1951 (PM Jawaharlal Nehru)."},
+  {id:106,year:"2018",category:C[5],q:"1. Parliament can place a law in the Ninth Schedule.\n2. Validity of a Ninth Schedule law cannot be examined by any court.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. Per I. R. Coelho (2007), laws added after 24 April 1973 are open to judicial review on basic structure."},
+  {id:107,year:"2013",category:C[5],q:"1. Amendment Bill can be initiated in Lok Sabha only.\n2. Federal changes require ratification by ALL States.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Can start in either House; needs ratification by ≥50% of States."},
+  {id:108,year:"2009",category:C[5],q:"Which Amendment caps Union Council of Ministers (incl. PM) at 15% of Lok Sabha strength?",options:{a:"90th",b:"91st",c:"92nd",d:"93rd"},answer:"b",explanation:"91st Amendment Act, 2003 (Article 75(1A))."},
+  {id:109,year:"2007",category:C[5],q:"Which Amendment caps Union and State Council of Ministers at 15% of LS / Legislative Assembly?",options:{a:"91st",b:"93rd",c:"95th",d:"97th"},answer:"a",explanation:"91st Amendment Act, 2003."},
+  {id:110,year:"2006",category:C[5],q:"What does the 104th Constitution Amendment Bill (2005) relate to?",options:{a:"Abolition of Legislative Councils",b:"Dual citizenship",c:"Quota to SEBCs in private educational institutions",d:"Quota for religious minorities in Central services"},answer:"c",explanation:"Enacted as the 93rd Amendment Act, 2005 (Article 15(5))."},
+  {id:111,year:"2005",category:C[5],q:"The Constitution (98th Amendment) Bill (2003) related to:",options:{a:"Service tax",b:"Constitution of the National Judicial Commission",c:"Delimitation on 2001 Census",d:"New boundaries between States"},answer:"b",explanation:"Proposed National Judicial Commission (lapsed in 2004). Later 98th Act (2012) inserted Art 371J."},
+  {id:112,year:"2003",category:C[5],q:"Which Bill must be passed by each House separately by special majority?",options:{a:"Ordinary Bill",b:"Money Bill",c:"Finance Bill",d:"Constitution Amendment Bill"},answer:"d",explanation:"Under Article 368(2)."},
+  {id:113,year:"2003",category:C[5],q:"Amendments related to raising the number of Lok Sabha members elected from States:",options:{a:"6th and 22nd",b:"13th and 38th",c:"7th and 31st",d:"11th and 42nd"},answer:"c",explanation:"7th (1956: 500) and 31st (1973: 525; later 530 in 1987)."},
+  {id:114,year:"2003",category:C[5],q:"The Ninth Schedule was added by:",options:{a:"First Amendment",b:"Eighth Amendment",c:"Ninth Amendment",d:"Forty second Amendment"},answer:"a",explanation:"First Amendment Act, 1951."},
+  {id:115,year:"2002",category:C[5],q:"The 93rd Constitutional Amendment Bill (2001) dealt with:",options:{a:"Reservation in govt employment",b:"Free and compulsory education for children aged 6–14 years",c:"30% reservation for women in govt jobs",d:"LS seats for new States"},answer:"b",explanation:"Enacted as the 86th Amendment Act, 2002 (Article 21A)."},
+  {id:116,year:"2001",category:C[5],q:"Match Amendment with Content:\nI. 69th (1991)  II. 75th (1994)  III. 80th (2000)  IV. 83rd (2000)\nA. Rent Tribunals  B. No SC quota in Arunachal Panchayats  C. Village Panchayats  D. 10th FC recommendations  E. NCT status to Delhi",options:{a:"I-E, II-A, III-D, IV-B",b:"I-A, II-E, III-C, IV-D",c:"I-E, II-A, III-C, IV-D",d:"I-A, II-E, III-D, IV-B"},answer:"a",explanation:"69th: NCT Delhi (E); 75th: Rent Tribunals (A); 80th: 10th FC (D); 83rd: Arunachal Panchayats (B)."},
+  {id:117,year:"1999",category:C[5],q:"An amendment can be initiated by:\nI. Lok Sabha  II. Rajya Sabha  III. State Legislatures  IV. President",options:{a:"I alone",b:"I, II and III",c:"II, III and IV",d:"I and II"},answer:"d",explanation:"Either House of Parliament only (Article 368(2))."},
+  {id:118,year:"1995",category:C[5],q:"Matters requiring ratification by ≥50% State Legislatures:\nI. Election of President  II. Representation of States in Parliament  III. Lists in 7th Schedule  IV. Abolition of State Legislative Council",options:{a:"I, II and III",b:"I, II and IV",c:"I, III and IV",d:"II, III and IV"},answer:"a",explanation:"I, II, and III. Abolition of Legislative Council is via ordinary law under Article 169."},
+
+  // Ch 07 (Q119-Q129)
+  {id:119,year:"2025",category:C[6],q:"How many were established as per provisions of the Constitution?\nI. Inter-State Council  II. National Security Council  III. Zonal Councils",options:{a:"Only one",b:"Only two",c:"All the three",d:"None"},answer:"a",explanation:"Only Inter-State Council (Article 263). NSC is executive (1998); Zonal Councils are statutory (States Reorganisation Act, 1956)."},
+  {id:120,year:"2024",category:C[6],q:"Post-2002 amendment, North Eastern Council (NEC) comprises:\n1. Governor of constituent State  2. CM  3. 3 Members nominated by President  4. Home Minister of India",options:{a:"1, 2 and 3 only",b:"1, 3 and 4 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"1, 2, and 3 (Act does not name Home Minister as member; he is nominated ex-officio Chairman since 2018)."},
+  {id:121,year:"2021",category:C[6],q:"How does India's parliamentary model differ from the British model?\n1. British Parliament is sovereign; Indian Parliament's power is limited.\n2. Constitutionality of Amendment is referred to Constitution Bench by SC.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct (Article 145(3) for 5-judge Constitution Bench)."},
+  {id:122,year:"2021",disputed:true,category:C[6],q:"Essential feature indicating Indian polity is federal in character:",options:{a:"The independence of judiciary is safeguarded.",b:"Union Legislature has elected representatives from constituent units.",c:"Union Cabinet can have elected representatives from regional parties.",d:"Fundamental Rights are enforceable by Courts of Law."},answer:"a",explanation:"Disputed key (UPSC key: a): Independent judiciary acts as umpire in federal disputes."},
+  {id:123,year:"2020",category:C[6],q:"A Parliamentary System of Government is one in which:",options:{a:"all parties are represented in Government",b:"the Government is responsible to the Parliament and can be removed by it",c:"Government elected and removed directly by people",d:"Government chosen by Parliament, cannot be removed before fixed term"},answer:"b",explanation:"Collective responsibility of executive to legislature."},
+  {id:124,year:"2017",category:C[6],q:"The main advantage of parliamentary form of government is that:",options:{a:"executive and legislature work independently",b:"provides continuity of policy and is more efficient",c:"the executive remains responsible to the legislature",d:"head of government cannot be changed without election"},answer:"c",explanation:"Accountability/responsibility of the executive to the legislature."},
+  {id:125,year:"2017",category:C[6],q:"Which is NOT a feature of Indian federalism?",options:{a:"Independent judiciary",b:"Clear division of powers between Centre and States",c:"Unequal representation in Rajya Sabha",d:"It is the result of an agreement among the federating units"},answer:"d",explanation:"India is a 'Union of States' (Art 1), not an agreement among independent States."},
+  {id:126,year:"2015",category:C[6],q:"There is a Parliamentary System of Government in India because:",options:{a:"Lok Sabha is elected directly by people",b:"Parliament can amend Constitution",c:"Rajya Sabha cannot be dissolved",d:"Council of Ministers is responsible to the Lok Sabha"},answer:"d",explanation:"Article 75(3): collective responsibility to Lok Sabha."},
+  {id:127,year:"2013",category:C[6],q:"Implied institutionally in parliamentary government:\n1. Cabinet members are MPs.  2. Hold office while enjoying Parliament's confidence.  3. Cabinet headed by Head of State.",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2. Cabinet is headed by the Prime Minister (Head of Government), not Head of State."},
+  {id:128,year:"1998",category:C[6],q:"Indian parliamentary system differs from British in that India has:",options:{a:"Both real and nominal executive",b:"Collective responsibility",c:"Bicameral legislature",d:"The system of judicial review"},answer:"d",explanation:"Judicial review under a written Constitution."},
+  {id:129,year:"1995",disputed:true,category:C[6],q:"Extra-constitutional and extra-legal devices for Centre-State cooperation:\nI. NDC  II. Governors' Conference  III. Zonal Councils  IV. Inter-State Council",options:{a:"I, II and III",b:"I, III and IV",c:"III and IV",d:"IV only"},answer:"a",explanation:"Disputed key (UPSC key: a). Inter-State Council is constitutional (Art 263)."},
+
+  // Ch 08 (Q130-Q144)
+  {id:130,year:"2025",category:C[7],q:"I: State Govts have no power to make rules for concessions of minor minerals.\nII: Central Govt has power to notify minor minerals under relevant law.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"d",explanation:"I is false (Section 15, MMDR Act 1957 gives States power to make minor-mineral rules). II is true (Section 3(e))."},
+  {id:131,year:"2024",category:C[7],q:"Which statement is correct as per the Constitution?",options:{a:"Inter-State trade and commerce is a State subject.",b:"Inter-State migration is a State subject.",c:"Inter-State quarantine is a Union subject under the Union List.",d:"Corporation tax is a State subject."},answer:"c",explanation:"Entry 81 of Union List (all others listed are also Union List subjects)."},
+  {id:132,year:"2023",category:C[7],q:"I: Prisons are managed by State Govts with their own rules.\nII: Governed by Prisons Act, 1894 keeping prisons under Provincial Govts.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"a",explanation:"Prisons are State List Entry 4, carrying forward the Prisons Act, 1894."},
+  {id:133,year:"2023",category:C[7],q:"1. Centre has duty to protect States from internal disturbances.\n2. Constitution exempts States from providing legal counsel for preventive detention.\n3. Under POTA 2002, confession before police cannot be used as evidence.",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"b",explanation:"1 (Art 355) and 2 (Art 22(3)(b)) are correct. Under POTA s.32, confession to SP+ was admissible."},
+  {id:134,year:"2019",category:C[7],q:"Which suggested Governor should be an eminent, detached outsider without recent intense political links?",options:{a:"First ARC (1966)",b:"Rajamannar Committee (1969)",c:"Sarkaria Commission (1983)",d:"NCRWC (2000)"},answer:"c",explanation:"Sarkaria Commission on Centre-State Relations."},
+  {id:135,year:"2018",category:C[7],q:"If President exercises Article 356 in a State:",options:{a:"Assembly automatically dissolved",b:"powers of Legislature of that State exercisable by or under authority of Parliament",c:"Article 19 suspended",d:"President can make laws directly"},answer:"b",explanation:"Article 356(1)(b). Assembly is not automatically dissolved."},
+  {id:136,year:"2017",category:C[7],q:"NOT necessarily consequences of President's rule in a State:\n1. Dissolution of Legislative Assembly  2. Removal of Council of Ministers  3. Dissolution of local bodies",options:{a:"1 and 2 only",b:"1 and 3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"1 (may be suspended) and 3 (unaffected). Council of Ministers is necessarily removed."},
+  {id:137,year:"2016",category:C[7],q:"Parliament acquires power to legislate on State List in national interest by resolution of:",options:{a:"LS simple majority",b:"LS 2/3 total membership",c:"RS simple majority",d:"Rajya Sabha by ≥2/3 members present and voting"},answer:"d",explanation:"Article 249 (Rajya Sabha special power)."},
+  {id:138,year:"2013",category:C[7],q:"Parliament can make law for implementing international treaties:",options:{a:"with consent of all States",b:"with consent of majority of States",c:"with consent of States concerned",d:"without the consent of any State"},answer:"d",explanation:"Article 253."},
+  {id:139,year:"2007",category:C[7],q:"Financial Emergency (Art 360):\n1. Ceases after 2 months unless approved by both Houses.\n2. President can reduce salaries of Union persons excluding SC/HC judges.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. President CAN reduce salaries of SC/HC judges during Financial Emergency."},
+  {id:140,year:"2006",category:C[7],q:"Which subject is under the Union List?",options:{a:"Regulation of labour and safety in mines and oilfields",b:"Agriculture",c:"Fisheries",d:"Public health"},answer:"a",explanation:"Union List Entry 55."},
+  {id:141,year:"2004",category:C[7],q:"Which pair is NOT correctly matched?",options:{a:"Forests : Concurrent List",b:"Stock Exchanges : Concurrent List",c:"Post Office Savings Bank : Union List",d:"Public Health : State List"},answer:"b",explanation:"Stock Exchanges are in the Union List (Entry 48)."},
+  {id:142,year:"2004",category:C[7],q:"Executive power of every State shall not impede/prejudice executive power of Union:",options:{a:"Article 257",b:"Article 258",c:"Article 355",d:"Article 356"},answer:"a",explanation:"Article 257(1)."},
+  {id:143,year:"2003",category:C[7],q:"Duty of the Union to protect every State against external aggression and internal disturbance:",options:{a:"Article 215",b:"Article 275",c:"Article 325",d:"Article 355"},answer:"d",explanation:"Article 355."},
+  {id:144,year:"2000",category:C[7],q:"Parliament can make law to implement international treaties:",options:{a:"with consent of all States",b:"majority of States",c:"States concerned",d:"without the consent of any State"},answer:"d",explanation:"Article 253."},
+
+  // Ch 09 (Q145-Q164)
+  {id:145,year:"2025",category:C[8],q:"I. An Ordinance can amend any Central Act.\nII. An Ordinance can abridge a Fundamental Right.\nIII. An Ordinance can come into effect from a back date.",options:{a:"I and II only",b:"II and III only",c:"I and III only",d:"I, II and III"},answer:"c",explanation:"I and III are correct. Ordinance is 'law' under Art 13 and cannot abridge FRs."},
+  {id:146,year:"2025",category:C[8],q:"Pardoning power of President:\nI. Subject to limited judicial review.\nII. Can exercise without advice of Central Govt.",options:{a:"I only",b:"II only",c:"Both I and II",d:"Neither I nor II"},answer:"a",explanation:"Only I (Epuru Sudhakar, 2006). Exercised on aid and advice of Council of Ministers (Maru Ram, 1980)."},
+  {id:147,year:"2023",category:C[8],q:"1. If President's election declared void, prior acts become invalid.\n2. Election can be postponed if some Assemblies are dissolved.\n3. Constitution prescribes time limits for President's assent to Bills.",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"d",explanation:"None is correct (Art 71(2), Art 71(4), Art 111)."},
+  {id:148,year:"2023",category:C[8],q:"1. Nominated members are in Presidential Electoral College.\n2. Higher Assembly seats = higher MLA vote value.\n3. MP MLA vote value > Kerala MLA vote value.\n4. Puducherry MLA vote value > Arunachal Pradesh MLA vote value.",options:{a:"Only one",b:"Only two",c:"Only three",d:"All four"},answer:"a",explanation:"Only 4 is correct (Puducherry 16 vs Arunachal 8; Kerala 152 vs MP 131)."},
+  {id:149,year:"2018",category:C[8],q:"1. Value of vote of each MLA varies from State to State.\n2. Value of vote of LS MPs > RS MPs.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. All elected MPs (LS & RS) have equal vote value."},
+  {id:150,year:"2015",category:C[8],q:"1. Executive Power of Union is vested in PM.\n2. PM is ex officio Chairman of Civil Services Board.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Executive power vested in President (Art 53); Cabinet Secretary chairs Civil Services Board."},
+  {id:151,year:"2014",category:C[8],q:"1. President makes rules for convenient transaction of GoI business.\n2. All executive actions expressed in name of PM.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 (Art 77(3)). Executive actions are in the name of the President (Art 77(1))."},
+  {id:152,year:"2012",category:C[8],q:"President causes to be laid before Parliament:\n1. Finance Commission recommendations  2. PAC report  3. CAG report  4. NCSC report",options:{a:"1 only",b:"2 and 4 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 3, and 4. PAC presents its report directly to Lok Sabha."},
+  {id:153,year:"2008",category:C[8],q:"Who held the office of Vice-President of India?\n1. M. Hidayatullah  2. Fakhruddin Ali Ahmed  3. Neelam Sanjiva Reddy  4. Shankar Dayal Sharma",options:{a:"1, 2, 3 and 4",b:"1 and 4 only",c:"2 and 3 only",d:"3 and 4 only"},answer:"b",explanation:"M. Hidayatullah (1979–84) and Shankar Dayal Sharma (1987–92)."},
+  {id:154,year:"2004",category:C[8],q:"Resolution for removing the Vice-President can be moved in:",options:{a:"Lok Sabha alone",b:"Either House",c:"Joint Sitting",d:"Rajya Sabha alone"},answer:"d",explanation:"Article 67(b): Rajya Sabha alone (14 days' notice)."},
+  {id:155,year:"2004",category:C[8],q:"Descending order of Warrant of Precedence:",options:{a:"AG - SC Judges - MPs - Dy Chairman RS",b:"Judges of SC - Deputy Chairman of RS - Attorney General of India - Members of Parliament",c:"AG - Dy Chairman RS - SC Judges - MPs",d:"SC Judges - AG - Dy Chairman RS - MPs"},answer:"b",explanation:"SC Judges (9) → Dy Chairman RS (10) → AG (11) → MPs (21)."},
+  {id:156,year:"2003",category:C[8],q:"Who ranks highest in the order of precedence?",options:{a:"Deputy Prime Minister",b:"Former President",c:"Governor of a State within his state",d:"Speaker of Lok Sabha"},answer:"c",explanation:"Governor within his own State ranks 4."},
+  {id:157,year:"2003",category:C[8],q:"Under which Article did President give assent to the 2002 electoral reforms ordinance?",options:{a:"Article 121",b:"Article 122",c:"Article 123",d:"Article 124"},answer:"c",explanation:"Article 123 (ordinance-making power)."},
+  {id:158,year:"2003",category:C[8],q:"Presidential Electoral College:\n1. MLA vote value = Pop / (MLAs × 100).\n2. MP vote value = Total MLA value / Total elected MPs.\n3. >5000 members in 2002 election.",options:{a:"1 and 2",b:"Only 2",c:"1 and 3",d:"Only 3"},answer:"b",explanation:"Only 2 (divisor in 1 is 1,000; 2002 college had 4,896 members)."},
+  {id:159,year:"2002",category:C[8],q:"Which statement is correct?",options:{a:"Planning Commission accountable to Parliament",b:"President can make ordinance when either of the two Houses is not in session",c:"Min age for SC judge is 40",d:"NDC has only Finance Minister and CMs"},answer:"b",explanation:"Article 123."},
+  {id:160,year:"2001",category:C[8],q:"Match Article:\nI. Art 54  II. Art 75  III. Art 155  IV. Art 164\nA. Election of President  B. Appointment of PM & CoM  C. Appointment of Governor  D. Appointment of CM & State CoM",options:{a:"I-A, II-B, III-C, IV-D",b:"I-A, II-B, III-D, IV-E",c:"I-B, II-A, III-C, IV-E",d:"I-B, II-A, III-D, IV-C"},answer:"a",explanation:"I-A, II-B, III-C, IV-D."},
+  {id:161,year:"1997",category:C[8],q:"In Presidential election, 'population' means population ascertained by:",options:{a:"1991 Census",b:"1981 Census",c:"1971 Census",d:"1961 Census"},answer:"c",explanation:"1971 Census (frozen by 42nd and 84th Amendments until first census after 2026)."},
+  {id:162,year:"1997",category:C[8],q:"I. President shall not be a member of either House.\nII. Parliament consists of President and two Houses.",options:{a:"Neither I nor II",b:"Both I and II",c:"I alone",d:"II alone"},answer:"b",explanation:"Article 59(1) and Article 79."},
+  {id:163,year:"1997",category:C[8],q:"Match Functionary with Oath:\nI. President  II. SC Judges  III. MPs  IV. Union Ministers\nA. Secrecy  B. Faithful Discharge  C. Allegiance to Constitution  D. Upholding Constitution & Law",options:{a:"I-C, II-D, III-A, IV-B",b:"I-D, II-C, III-B, IV-A",c:"I-C, II-D, III-B, IV-A",d:"I-D, II-C, III-A, IV-B"},answer:"b",explanation:"I-D, II-C, III-B, IV-A."},
+  {id:164,year:"1996",category:C[8],q:"Part of Presidential electoral college but NOT of impeachment forum:",options:{a:"Lok Sabha",b:"Rajya Sabha",c:"State Legislative Councils",d:"State Legislative Assemblies"},answer:"d",explanation:"Elected MLAs vote in election (Art 54) but not in impeachment (Art 61)."},
+
+  // Ch 10 (Q165-Q184)
+  {id:165,year:"2024",category:C[9],q:"Duties of Chief of Defence Staff (CDS):\n1. Permanent Chairman, Chiefs of Staff Committee\n2. Military command over three Service Chiefs\n3. Principal Military Advisor to Defence Minister on tri-Service matters",options:{a:"1, 2 and 3",b:"1 and 2 only",c:"2 and 3 only",d:"1 and 3 only"},answer:"d",explanation:"1 and 3 are correct. CDS exercises NO military command over the three Service Chiefs."},
+  {id:166,year:"2022",category:C[9],q:"1. Constitution classifies ministers into four ranks.\n2. Total Union ministers (incl. PM) ≤15% of LS strength.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Art 75(1A)). Ranks are a matter of convention, not in the Constitution."},
+  {id:167,year:"2021",category:C[9],q:"1. Gopalaswamy Iyengar Committee suggested a minister & secretary solely for administrative reform.\n2. In 1970, Dept of Personnel was created on ARC 1966 recommendation under PM's charge.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct."},
+  {id:168,year:"2017",category:C[9],q:"Principle underlying the Cabinet form of Government:",options:{a:"Minimizing criticism",b:"Speeding up activities",c:"Mechanism of parliamentary democracy ensuring collective responsibility of Government to the people",d:"Strengthening hands of head of govt"},answer:"c",explanation:"Collective responsibility (Article 75(3))."},
+  {id:169,year:"2014",category:C[9],q:"Functions of Cabinet Secretariat:\n1. Prepare agenda for Cabinet meetings  2. Secretarial assistance to Cabinet Committees  3. Allocate financial resources to Ministries",options:{a:"1 only",b:"2 and 3 only",c:"1 and 2 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 2. Financial allocation is done through the Budget (Ministry of Finance)."},
+  {id:170,year:"2013",category:C[9],q:"1. CoM collectively responsible to Parliament.\n2. Union Ministers hold office during pleasure of President.\n3. PM communicates legislative proposals to President.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3 (Art 75(2), Art 78). Collectively responsible to Lok Sabha only (Art 75(3))."},
+  {id:171,year:"2012",category:C[9],q:"The Prime Minister of India, at the time of appointment:",options:{a:"need not be a member of either House but must become one within six months",b:"must become LS member within six months",c:"must be MP of one House",d:"must be LS member"},answer:"a",explanation:"Article 75(5) (either House within 6 months)."},
+  {id:172,year:"2009",category:C[9],q:"Department of Atomic Energy is under the administration of:",options:{a:"Prime Minister's Office",b:"Cabinet Secretariat",c:"Ministry of Power",d:"Ministry of S&T"},answer:"a",explanation:"Directly under the Prime Minister."},
+  {id:173,year:"2009",category:C[9],q:"1. All Cabinet Ministers must be sitting LS members.\n2. Union Cabinet Secretariat operates under Ministry of Parliamentary Affairs.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither. RS members can be Cabinet Ministers; Cabinet Secretariat is directly under PM."},
+  {id:174,year:"2009",disputed:true,category:C[9],q:"1. Ministries at Centre on 15 Aug 1947 = 18.\n2. Ministries at Centre at present (2009) = 36.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Disputed key (answer a): 18 in 1947; close to 50 by 2009."},
+  {id:175,year:"2009",category:C[9],q:"1. Ministries/Departments created by PM on advice of Cabinet Secretary.\n2. Assigned to Minister by President on advice of PM.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2. Ministries are created by President on PM's advice (Art 77(3))."},
+  {id:176,year:"2008",category:C[9],q:"Department of Border Management is under which Ministry?",options:{a:"Ministry of Defence",b:"Ministry of Home Affairs",c:"Ministry of Shipping/Transport",d:"MoEF"},answer:"b",explanation:"Ministry of Home Affairs (created Jan 2004)."},
+  {id:177,year:"2007",category:C[9],q:"1. Nehru was in his 4th term at death.\n2. Nehru represented Rae Bareilly.\n3. First non-Congress PM assumed office in 1977.",options:{a:"1 and 2 only",b:"3 only",c:"1 only",d:"1 and 3"},answer:"d",explanation:"1 and 3. Nehru represented Phulpur."},
+  {id:178,year:"2007",category:C[9],q:"Who have been Union Finance Minister?\n1. V.P. Singh  2. R. Venkataraman  3. Y.B. Chavan  4. Pranab Mukherjee",options:{a:"1, 2 and 3 only",b:"1, 3 and 4 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four served as Union Finance Ministers."},
+  {id:179,year:"2007",category:C[9],q:"A: CoM collectively responsible to both LS and RS.\nR: Members of both LS and RS are eligible to be Union Ministers.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"d",explanation:"A is false (responsible to LS only). R is true."},
+  {id:180,year:"2004",category:C[9],q:"Which Dept : Ministry pair was correctly matched in 2004?\n1. Women & Child Dev : Health  2. Official Languages : HRD  3. Drinking Water : Water Resources",options:{a:"1",b:"2",c:"3",d:"None"},answer:"d",explanation:"None (WCD was HRD; Official Language is MHA; Drinking Water was Rural Dev)."},
+  {id:181,year:"2002",category:C[9],q:"Amendment empowering President to send back advice once for reconsideration by CoM:",options:{a:"39th",b:"40th",c:"42nd",d:"44th"},answer:"d",explanation:"44th Amendment (1978), proviso to Article 74(1)."},
+  {id:182,year:"1997",category:C[9],q:"If the PM belongs to the Upper House (Rajya Sabha):",options:{a:"he will not be able to vote in his favour in a no-confidence motion",b:"cannot speak on Budget in LS",c:"statements only in RS",d:"must join LS in 6 months"},answer:"a",explanation:"Votes only in his own House (Article 88)."},
+  {id:183,year:"1996",category:C[9],q:"The Prime Minister of India:",options:{a:"chooses ministers only from MPs",b:"after President's counselling",c:"has full discretion in choice of persons to serve as ministers",d:"limited by President's discretion"},answer:"c",explanation:"President appoints on PM's advice (Article 75(1))."},
+  {id:184,year:"1995",category:C[9],q:"NOT explicitly in Constitution but followed as a convention:",options:{a:"Finance Minister from LS",b:"PM resigns on losing LS majority",c:"All parts of India represented in the Council of Ministers",d:"Speaker officiates if Pres & VP vacant"},answer:"c",explanation:"Regional representation in the Cabinet is a convention."},
+
+  // Ch 11 (Q185-Q214)
+  {id:185,year:"2026",provisional:true,category:C[10],q:"Questions asked in Parliament:\n1. Unstarred questions = oral answer.\n2. Starred questions = written answer.\n3. No supplementary question on an unstarred question.",options:{a:"All three correct.",b:"Two correct incl. statement 2.",c:"There is only one correct statement.",d:"No correct statement."},answer:"c",explanation:"Provisional 2026 key: Only statement 3 is correct (1 and 2 are swapped)."},
+  {id:186,year:"2025",category:C[10],q:"I. Speaker does not vacate office on dissolution until before first meeting of new LS.\nII. Constitution requires Speaker to resign from political party immediately.\nIII. Speaker removable by effective majority of LS after 14 days' notice.",options:{a:"I and II only",b:"II and III only",c:"I and III only",d:"I, II and III"},answer:"c",explanation:"I and III (Art 94). Constitution does not require resigning from party."},
+  {id:187,year:"2024",category:C[10],q:"While resolution for removal of LS Speaker is under consideration:\n1. Shall not preside.  2. Shall not have right to speak.  3. Shall not vote in first instance.",options:{a:"1 only",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only 1 (Art 96). He CAN speak and vote in the first instance (no casting vote)."},
+  {id:188,year:"2024",category:C[10],q:"1. Prorogation needs no CoM advice.\n2. President can prorogue House even in session.\n3. Dissolution normally on CoM advice.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"c",explanation:"2 and 3. Prorogation requires CoM advice (Art 74)."},
+  {id:189,year:"2022",category:C[10],q:"Exclusive power(s) of Lok Sabha:\n1. Ratify Emergency  2. Pass no-confidence motion  3. Impeach President",options:{a:"1 and 2",b:"2 only",c:"1 and 3",d:"3 only"},answer:"b",explanation:"Only 2 (no-confidence motion)."},
+  {id:190,year:"2022",category:C[10],q:"Deputy Speaker of LS:\n1. Election date fixed by Speaker.\n2. Mandatory to be from Opposition or ruling party.\n3. Same powers as Speaker when presiding; no appeal.\n4. Motion moved by Speaker & seconded by PM.",options:{a:"1 and 3 only",b:"1, 2 and 3",c:"3 and 4 only",d:"2 and 4 only"},answer:"a",explanation:"1 and 3 are correct."},
+  {id:191,year:"2020",category:C[10],q:"Rajya Sabha has equal powers with Lok Sabha in:",options:{a:"creating new All India Services",b:"amending the Constitution",c:"removal of government",d:"cut motions"},answer:"b",explanation:"Article 368 requires special majority in both Houses separately."},
+  {id:192,year:"2020",category:C[10],q:"1. President can summon Parliament at any place he thinks fit.\n2. Constitution provides for 3 sessions a year.\n3. No minimum number of sitting days.",options:{a:"1 only",b:"2 only",c:"1 and 3 only",d:"2 and 3 only"},answer:"c",explanation:"1 and 3 (3 sessions is convention, max gap 6 months)."},
+  {id:193,year:"2019",category:C[10],q:"1. Parliament (Prevention of Disqualification) Act 1959 exempts several posts from Office of Profit.\n2. Amended 5 times.\n3. 'Office of Profit' is well-defined in Constitution.",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2. Constitution does NOT define 'office of profit'."},
+  {id:194,year:"2018",category:C[10],q:"1. In 1st LS, largest opposition party was Swatantra Party.\n2. Leader of Opposition first recognised in 1969.\n3. Needs minimum 75 members.",options:{a:"1 and 3 only",b:"2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"Only 2 (Ram Subhag Singh, 1969). 1st LS largest opp was CPI; threshold is 1/10th (55 seats)."},
+  {id:195,year:"2017",category:C[10],q:"Parliament exercises control over CoM through:\n1. Adjournment motion  2. Question hour  3. Supplementary questions",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three."},
+  {id:196,year:"2014",category:C[10],q:"1. No mention of No-Confidence Motion in Constitution.\n2. Can be introduced in Lok Sabha only.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both are correct (Rule 198 of LS)."},
+  {id:197,year:"2013",category:C[10],q:"1. Chairman and Dy Chairman of RS are not members of RS.\n2. Nominated MPs can't vote in Presidential election but can vote in VP election.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Dy Chairman IS a member of RS)."},
+  {id:198,year:"2012",category:C[10],q:"Purpose of an adjournment motion in Parliament:",options:{a:"allow discussion on a definite matter of urgent public importance",b:"collect info from ministers",c:"reduce specific amount in demand",d:"postpone proceedings for disorder"},answer:"a",explanation:"Interrupts normal business for an urgent matter of public importance."},
+  {id:199,year:"2012",disputed:true,category:C[10],q:"1. UTs not represented in RS.  2. CEC adjudicates election disputes.  3. Parliament = LS + RS only.",options:{a:"1 only",b:"2 and 3",c:"1 and 3",d:"None"},answer:"d",explanation:"None is correct (Delhi, Puducherry, J&K in RS; HCs adjudicate disputes; Parliament = President + LS + RS)."},
+  {id:200,year:"2012",category:C[10],q:"Lok Sabha Speaker:\n1. Holds office at President's pleasure.  2. Need not be member at election (6 months).  3. Resignation addressed to Deputy Speaker.",options:{a:"1 and 2 only",b:"3 only",c:"1, 2 and 3",d:"None"},answer:"b",explanation:"Only 3 (Article 94(b))."},
+  {id:201,year:"2012",category:C[10],q:"Special powers conferred on Rajya Sabha:",options:{a:"Change State territory/name",b:"Pass resolution empowering Parliament to legislate on State List & create All India Services",c:"Amend Presidential election",d:"Determine EC functions"},answer:"b",explanation:"Articles 249 and 312."},
+  {id:202,year:"2007",category:C[10],q:"Speaker of the First Lok Sabha:",options:{a:"Hukam Singh",b:"G. V. Mavalankar",c:"K. M. Munshi",d:"U. N. Dhebar"},answer:"b",explanation:"G. V. Mavalankar (1952–1956)."},
+  {id:203,year:"2006",disputed:true,category:C[10],q:"1. RS alone can declare Parliament may legislate on State List in national interest.\n2. Emergency resolutions passed only by LS.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 (Article 249). Emergency needs approval of both Houses."},
+  {id:204,year:"2004",category:C[10],q:"1. Speaker adjourns sine die; on prorogation only President summons.\n2. Automatic dissolution after 5 years even without formal order.\n3. Speaker continues till before first meeting of new House.",options:{a:"1 and 2",b:"2 and 3",c:"1 and 3",d:"1, 2 and 3"},answer:"d",explanation:"All three are correct."},
+  {id:205,year:"2004",category:C[10],q:"Which statement is NOT correct?",options:{a:"In LS, a no-confidence motion has to set out the grounds on which it is based",b:"No conditions of admissibility laid down",c:"Must be taken up within 10 days",d:"RS cannot entertain it"},answer:"a",explanation:"No-confidence motion need NOT set out any grounds."},
+  {id:206,year:"2004",category:C[10],q:"Fourth Schedule of the Constitution:",options:{a:"Distribution of powers",b:"Languages",c:"Tribal areas",d:"Allocates seats in the Council of States"},answer:"d",explanation:"Allocates Rajya Sabha seats (Article 80(2))."},
+  {id:207,year:"2004",category:C[10],q:"Who was NEVER the Lok Sabha Speaker?",options:{a:"K. V. K. Sundaram",b:"G. S. Dhillon",c:"Baliram Bhagat",d:"Hukum Singh"},answer:"a",explanation:"K. V. K. Sundaram was India's second Chief Election Commissioner (1958–67)."},
+  {id:208,year:"2003",category:C[10],q:"Which statement is correct?",options:{a:"Only RS can have nominated members",b:"2 Anglo-Indians nominated to RS",c:"No constitutional bar for a nominated member to be appointed Union minister",d:"Nominated member votes in both Pres & VP elections"},answer:"c",explanation:"No constitutional bar (Article 75)."},
+  {id:209,year:"2002",category:C[10],q:"The term of the Lok Sabha:",options:{a:"cannot be extended",b:"extended 6 months at a time",c:"extended by one year at a time during proclamation of emergency",d:"2 years at a time"},answer:"c",explanation:"Article 83(2)."},
+  {id:210,year:"2001",category:C[10],q:"Fourth Schedule describes:",options:{a:"Union-State power distribution",b:"Languages",c:"Tribal areas",d:"Allocates seats in Council of States"},answer:"d",explanation:"Rajya Sabha seat allocation."},
+  {id:211,year:"2000",category:C[10],q:"Speaker asks a member to stop speaking and let another speak:",options:{a:"decorum",b:"crossing the floor",c:"interpellation",d:"yielding the floor"},answer:"d",explanation:"Yielding the floor."},
+  {id:212,year:"1997",category:C[10],q:"A: 33% women reservation in Parliament/Assemblies needs no Constitutional amendment.\nR: Political parties can allocate 33% tickets to women without amendment.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"d",explanation:"A is false (done by 106th Amendment, 2023). R is true."},
+  {id:213,year:"1995",category:C[10],q:"LS max 552 = 530 States + 2 nominated Anglo-Indian + X. 'X' is:",options:{a:"Non-MP ministers",b:"20 nominated members",c:"Not more than 20 representatives of Union Territories",d:"Attorney General"},answer:"c",explanation:"Article 81."},
+  {id:214,year:"1995",category:C[10],q:"Right to vote in elections to BOTH Lok Sabha and Rajya Sabha:",options:{a:"Elected MPs of LS",b:"Elected MPs of RS",c:"Elected MLCs",d:"Elected members of the Lower House of State Legislature (MLAs)"},answer:"d",explanation:"Elected MLAs elect RS members (Art 80(4)) and vote in LS elections as citizens."},
+
+  // Ch 12 (Q215-Q244)
+  {id:215,year:"2026",provisional:true,category:C[11],q:"Committee on Welfare of SCs and STs:\n1. Chairperson appointed by RS Chairman.\n2. 20 RS + 10 LS members.\n3. No Minister except Social Justice Minister.\n4. Fixed term of 2 years.",options:{a:"Four correct.",b:"Only one correct (2).",c:"Two correct incl. 1.",d:"There is no correct statement."},answer:"d",explanation:"Provisional 2026 key: None is correct (Speaker appoints Chair; 20 LS + 10 RS; NO Minister allowed; 1-year term)."},
+  {id:216,year:"2024",category:C[11],q:"Money Bill:\n1. Art 109 special procedure.  2. Not introduced in RS.  3. RS can approve/suggest changes, not reject.  4. RS amendments must be accepted by LS.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1, 2 and 3",d:"1, 3 and 4"},answer:"c",explanation:"1, 2, and 3. LS is not bound to accept RS recommendations."},
+  {id:217,year:"2024",category:C[11],q:"Ethics Committee in LS:\n1. Initially ad-hoc.  2. Only LS member can complain.  3. Cannot take up sub-judice matter.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3. Any person can complain through a Lok Sabha member."},
+  {id:218,year:"2024",disputed:true,category:C[11],q:"1. Finance Minister on behalf of PM lays Annual Financial Statement.\n2. No demand for grant except on recommendation of President.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Disputed key (UPSC key: c). Strictly Art 112 says President causes it to be laid."},
+  {id:219,year:"2024",category:C[11],q:"1. Bill pending in LS lapses on dissolution.\n2. Bill passed by LS and pending in RS lapses.\n3. Bill with notified joint sitting lapses.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"b",explanation:"1 and 2. Joint sitting notified before dissolution does NOT lapse (Art 108(5))."},
+  {id:220,year:"2023",disputed:true,category:C[11],q:"1. RS can amend/reject Finance Bill.\n2. RS cannot amend/reject Money Bill.\n3. No joint sitting for Money Bill; joint sitting necessary for Finance Bill.",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"b",explanation:"Disputed key (UPSC key: Only two — 1 and 2). Joint sitting for Financial Bill is possible, never 'necessary'."},
+  {id:221,year:"2020",category:C[11],q:"'The Macro Economic Framework Statement' is mandated by:",options:{a:"Parliamentary convention",b:"Art 112 & 110(1)",c:"Art 113",d:"Fiscal Responsibility and Budget Management Act, 2003"},answer:"d",explanation:"Section 3 of the FRBM Act, 2003."},
+  {id:222,year:"2019",category:C[11],q:"Which review independent regulators in telecom, insurance, electricity, etc.?\n1. Ad Hoc Committees of Parliament  2. Dept-Related Standing Committees  3. Finance Commission  4. FSLRC  5. NITI Aayog",options:{a:"1 and 2",b:"1, 3 and 4",c:"3, 4 and 5",d:"2 and 5"},answer:"a",explanation:"1 and 2 (parliamentary committees)."},
+  {id:223,year:"2018",category:C[11],q:"Which committee scrutinizes Executive's delegated rule-making?",options:{a:"Government Assurances",b:"Committee on Subordinate Legislation",c:"Rules Committee",d:"Business Advisory Committee"},answer:"b",explanation:"Committee on Subordinate Legislation."},
+  {id:224,year:"2018",category:C[11],q:"Regarding Money Bill, which is NOT correct?",options:{a:"Imposition/abolition/regulation of tax",b:"Custody of CFI or Contingency Fund",c:"Appropriation of moneys out of the Contingency Fund of India",d:"Regulation of borrowing"},answer:"c",explanation:"Appropriation under Art 110(1)(d) relates only to Consolidated Fund of India."},
+  {id:225,year:"2017",category:C[11],q:"1. Private member's bill is presented by a nominated MP.\n2. Recently passed for the first time in history.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Presented by any non-minister MP; 14 have become law (last in 1970)."},
+  {id:226,year:"2016",category:C[11],q:"1. Bill pending in LS lapses on prorogation.\n2. Bill pending in RS not passed by LS does not lapse on LS dissolution.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Art 107(3), Art 107(4))."},
+  {id:227,year:"2015",category:C[11],q:"1. RS cannot reject/amend Money Bill.  2. RS cannot vote on Demands for Grants.  3. RS cannot discuss Annual Financial Statement.",options:{a:"1 only",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"1 and 2. RS CAN discuss the Budget."},
+  {id:228,year:"2015",category:C[11],q:"Bill referred to joint sitting has to be passed by:",options:{a:"simple majority of members present and voting",b:"3/4 majority",c:"2/3 majority",d:"absolute majority"},answer:"a",explanation:"Article 108(4)."},
+  {id:229,year:"2015",category:C[11],q:"1. Dept of Revenue prepares Union Budget.\n2. No withdrawal from CFI without Parliament authorization.\n3. Public Account disbursements also need Parliament authorization.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"2 only",d:"1, 2 and 3"},answer:"c",explanation:"Only 2. Dept of Economic Affairs prepares Budget; Public Account needs no appropriation."},
+  {id:230,year:"2014",category:C[11],q:"Largest Committee of the Parliament among:",options:{a:"Public Accounts",b:"Committee on Estimates",c:"Public Undertakings",d:"Petitions"},answer:"b",explanation:"Estimates Committee: 30 members (all Lok Sabha)."},
+  {id:231,year:"2013",category:C[11],q:"What follows if a Money Bill is substantially amended by Rajya Sabha?",options:{a:"LS may still proceed with the Bill, accepting or not accepting RS recommendations",b:"LS cannot consider further",c:"LS sends back for reconsideration",d:"Joint sitting"},answer:"a",explanation:"Article 109."},
+  {id:232,year:"2013",category:C[11],q:"Public Accounts Committee:\n1. Not more than 25 LS members.  2. Scrutinizes appropriation/finance accounts.  3. Examines CAG report.",options:{a:"1 only",b:"2 and 3 only",c:"3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3. PAC has 22 members (15 LS + 7 RS)."},
+  {id:233,year:"2012",category:C[11],q:"Parliamentary control over public finance:\n1. Annual Financial Statement  2. Appropriation Bill  3. Supplementary grants & vote-on-account  4. Parliamentary Budget Office  5. Finance Bill",options:{a:"1, 2, 3 and 5 only",b:"1, 2 and 4 only",c:"3, 4 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"a",explanation:"1, 2, 3, and 5 (India has no Parliamentary Budget Office)."},
+  {id:234,year:"2012",category:C[11],q:"Joint sitting applies to:\n1. Ordinary Legislation  2. Money Bill  3. Constitution Amendment Bill",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only Ordinary Legislation (and Financial Bills)."},
+  {id:235,year:"2011",category:C[11],q:"Authorization for withdrawal from Consolidated Fund of India must come from:",options:{a:"President",b:"The Parliament of India",c:"Prime Minister",d:"Finance Minister"},answer:"b",explanation:"Article 114(3)."},
+  {id:236,year:"2011",category:C[11],q:"When the annual Union Budget is not passed by the Lok Sabha:",options:{a:"Budget modified and presented again",b:"referred to RS",c:"Finance Minister resigns",d:"PM submits resignation of Council of Ministers"},answer:"d",explanation:"Collective responsibility (Article 75(3))."},
+  {id:237,year:"2010",category:C[11],q:"Responsible for preparation and presentation of Union Budget:",options:{a:"Dept of Revenue",b:"Department of Economic Affairs",c:"Dept of Financial Services",d:"Dept of Expenditure"},answer:"b",explanation:"Budget Division, Department of Economic Affairs."},
+  {id:238,year:"2007",category:C[11],q:"1. PAC Chairman appointed by LS Speaker.\n2. PAC has LS, RS, and industry/trade persons.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1. Comprises MPs only (15 LS + 7 RS)."},
+  {id:239,year:"2004",disputed:true,category:C[11],q:"Which is NOT correct?",options:{a:"Appropriation Bill must be passed by both Houses",b:"No money withdrawn without Appropriation Act",c:"Finance Bill needed for new taxes, not existing rate changes",d:"No Money Bill without President's recommendation"},answer:"a",explanation:"Disputed key (UPSC key: a). Deemed passed if RS does not return within 14 days."},
+  {id:240,year:"2003",category:C[11],q:"1. Estimates Committee entirely LS; PAC & COPU include RS.\n2. Ministry of Parliamentary Affairs under Cabinet Committee on Parliamentary Affairs.\n3. Minister nominates MPs to govt committees/boards.",options:{a:"1 and 2",b:"2 and 3",c:"1 and 3",d:"1, 2 and 3"},answer:"d",explanation:"All three are correct."},
+  {id:241,year:"2003",category:C[11],q:"1. Joint sitting under Art 108.  2. First in 1961.  3. Second for Banking Service Commission (Repeal) Bill.",options:{a:"1 and 2",b:"2 and 3",c:"1 and 3",d:"1, 2 and 3"},answer:"d",explanation:"All three (3rd was POTA, 2002)."},
+  {id:242,year:"2002",category:C[11],q:"Consultative Committee of MPs for Railway Zones is constituted by:",options:{a:"President",b:"Ministry of Railways",c:"Ministry of Parliamentary Affairs",d:"Ministry of Transport"},answer:"c",explanation:"Ministry of Parliamentary Affairs."},
+  {id:243,year:"2001",category:C[11],q:"How does Indian Parliament exercise control over administration?",options:{a:"Consultative Committees",b:"Through Parliamentary Committees",c:"Periodic reports",d:"Issuing writs"},answer:"b",explanation:"PAC, Estimates, COPU, Standing Committees."},
+  {id:244,year:"2000",category:C[11],q:"Which statement about a Money Bill is NOT correct?",options:{a:"A Money Bill can be tabled in either House of Parliament",b:"Speaker is final authority",c:"RS must return within 14 days",d:"President cannot return for reconsideration"},answer:"a",explanation:"Lok Sabha only (Article 109)."},
+
+  // Ch 13 (Q245-Q268)
+  {id:245,year:"2024",category:C[12],q:"A Writ of Prohibition is issued by SC or HCs to:",options:{a:"govt officer",b:"Parliament/Assembly",c:"the lower court prohibiting continuation of proceedings in a case",d:"Govt against unconstitutional policy"},answer:"c",explanation:"Issued to lower court/tribunal exceeding or lacking jurisdiction."},
+  {id:246,year:"2022",category:C[12],q:"1. Contempt of Courts Act 1971 followed H.N. Sanyal Committee.\n2. Constitution empowers SC & HCs to punish for contempt.\n3. Constitution defines Civil & Criminal Contempt.\n4. Parliament can make laws on Contempt.",options:{a:"1 and 2 only",b:"1, 2 and 4",c:"3 and 4 only",d:"3 only"},answer:"b",explanation:"1, 2, and 4. Definitions are in Section 2 of the 1971 Act, not the Constitution."},
+  {id:247,year:"2022",disputed:true,category:C[12],q:"1. Mandamus won't lie against private org unless entrusted with public duty.\n2. Mandamus won't lie against a Company even if Govt Company.\n3. Any public minded person can seek Quo Warranto.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"Disputed key (UPSC key: 1, 2 and 3, citing Praga Tools 1969 for statement 2)."},
+  {id:248,year:"2021",disputed:true,category:C[12],q:"1. Retired SC judge can be called back by CJI with President's prior permission.\n2. A High Court has power to review its own judgement as SC does.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Disputed key (UPSC key: 1 only, Art 128; express constitutional review power is only Art 137 for SC)."},
+  {id:249,year:"2019",category:C[12],q:"1. Impeachment motion of SC judge cannot be rejected by Speaker.\n2. Constitution defines 'incapacity and proved misbehaviour'.\n3. Process details in Judges (Inquiry) Act, 1968.\n4. Requires special majority in both Houses.",options:{a:"1 and 2",b:"3 only",c:"3 and 4 only",d:"1, 3 and 4"},answer:"c",explanation:"3 and 4 are correct."},
+  {id:250,year:"2019",category:C[12],q:"'Ordinary laws cannot limit constitutional powers under Article 142' means:",options:{a:"EC decisions unchallengeable",b:"Supreme Court is not constrained in exercise of its powers by laws made by Parliament",c:"Financial Emergency without Cabinet",d:"State laws need Union concurrence"},answer:"b",explanation:"Article 142 ('complete justice')."},
+  {id:251,year:"2019",category:C[12],q:"1. No High Court can declare a central law constitutionally invalid.\n2. A constitutional amendment cannot be questioned by SC.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither (43rd Amendment restored HC power; Kesavananda allows SC review of amendments)."},
+  {id:252,year:"2017",category:C[12],q:"In India, Judicial Review implies:",options:{a:"power of Judiciary to pronounce upon constitutionality of laws and executive orders",b:"question wisdom of laws",c:"review Bills before assent",d:"review its own judgements"},answer:"a",explanation:"Checking constitutionality of laws and executive orders."},
+  {id:253,year:"2015",category:C[12],q:"Custodian of the Constitution of India:",options:{a:"President",b:"Prime Minister",c:"Lok Sabha Secretariat",d:"The Supreme Court of India"},answer:"d",explanation:"Supreme Court of India."},
+  {id:254,year:"2014",disputed:true,category:C[12],q:"SC power to decide disputes between Centre and States:",options:{a:"advisory",b:"appellate",c:"original jurisdiction",d:"writ"},answer:"c",explanation:"Article 131 (exclusive original jurisdiction)."},
+  {id:255,year:"2014",category:C[12],q:"Power to increase the number of judges in the Supreme Court:",options:{a:"President",b:"the Parliament",c:"CJI",d:"Law Commission"},answer:"b",explanation:"Article 124(1)."},
+  {id:256,year:"2012",disputed:true,category:C[12],q:"Original jurisdiction of SC:\n1. GoI vs States  2. Election disputes  3. GoI vs UT  4. Two or more States",options:{a:"1 and 2",b:"2 and 3",c:"1 and 4",d:"3 and 4"},answer:"c",explanation:"1 and 4 (Article 131)."},
+  {id:257,year:"2012",category:C[12],q:"Safeguards for autonomy of SC:\n1. President consults CJI.  2. Removed by CJI only.  3. Salaries charged on CFI.  4. Staff appointed by govt consulting CJI.",options:{a:"1 and 3 only",b:"3 and 4 only",c:"4 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"1 and 3."},
+  {id:258,year:"2010",category:C[12],q:"SC tenders advice to President:\n1. On own initiative.  2. If he seeks such advice.  3. Only on FR matters.",options:{a:"1 only",b:"2 only",c:"3 only",d:"1 and 2 only"},answer:"b",explanation:"Only 2 (Article 143)."},
+  {id:259,year:"2008",category:C[12],q:"1. Justice V. R. Krishna Iyer was CJI.\n2. Progenitor of PIL in India.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (never CJI)."},
+  {id:260,year:"2007",category:C[12],q:"1. Judges (Inquiry) Bill 2006 Judicial Council covers CJI too.\n2. Under Domestic Violence Act 2005, petition before 1st Class Judicial Magistrate.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (2006 Bill excluded CJI)."},
+  {id:261,year:"2006",disputed:true,category:C[12],q:"CJI credited with introducing PIL to India:",options:{a:"M. Hidayatullah",b:"A. M. Ahmadi",c:"A. S. Anand",d:"P. N. Bhagwati"},answer:"d",explanation:"Disputed key (UPSC key: P. N. Bhagwati)."},
+  {id:262,year:"2005",disputed:true,category:C[12],q:"1. Parliament cannot enlarge SC jurisdiction.\n2. SC & HC staff appointed by CJ and charged on CFI.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither (Art 138/139 allow enlarging; HC expenses charged on Consolidated Fund of STATE)."},
+  {id:263,year:"2003",category:C[12],q:"Power to enlarge SC jurisdiction on Union List matters:",options:{a:"President",b:"CJI",c:"The Parliament",d:"Law Ministry"},answer:"c",explanation:"Article 138(1)."},
+  {id:264,year:"2003",category:C[12],q:"Article for 2002 Gujarat election reference to SC:",options:{a:"142",b:"143",c:"144",d:"145"},answer:"b",explanation:"Article 143 (advisory jurisdiction)."},
+  {id:265,year:"2001",category:C[12],q:"SC tenders advice to President on law/fact:",options:{a:"on own initiative",b:"only if he seeks such advice",c:"only FRs",d:"only unity/integrity"},answer:"b",explanation:"Article 143."},
+  {id:266,year:"1997",category:C[12],q:"The concept of Public Interest Litigation originated in:",options:{a:"UK",b:"Australia",c:"the United States",d:"Canada"},answer:"c",explanation:"United States (1960s)."},
+  {id:267,year:"1997",category:C[12],q:"A: Willful disobedience of Court orders & derogatory language = Contempt of Court.\nR: Judicial activism cannot be practised without contempt powers.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"b",explanation:"Both true, R does not explain A."},
+  {id:268,year:"1996",disputed:true,category:C[12],q:"SC power to decide Centre-State disputes:",options:{a:"advisory",b:"appellate",c:"original jurisdiction",d:"constitutional"},answer:"c",explanation:"Article 131 (original jurisdiction)."},
+
+  // Ch 14 (Q269-Q280)
+  {id:269,year:"2025",category:C[13],q:"I. Constitution explicitly mentions Governor acts in discretion in certain spheres.\nII. President can reserve a State Bill on his own without Governor forwarding it.",options:{a:"I only",b:"II only",c:"Both I and II",d:"Neither I nor II"},answer:"a",explanation:"Only I (Article 163(1))."},
+  {id:270,year:"2025",category:C[13],q:"I. Governor not answerable to any court for duties.\nII. No criminal proceedings during term.\nIII. State legislators not liable in court for anything said in House.",options:{a:"I and II only",b:"II and III only",c:"I and III only",d:"I, II and III"},answer:"d",explanation:"All three (Articles 361(1), 361(2), 194(2))."},
+  {id:271,year:"2019",category:C[13],q:"1. Governor addresses House at start of first session of year.\n2. If State Legislature lacks a rule, it follows Lok Sabha rule.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct (Article 176 + practice)."},
+  {id:272,year:"2018",category:C[13],q:"1. Assembly Speaker vacates office if ceases to be member.\n2. Vacates immediately upon dissolution.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 (Article 179). Continues till before first meeting of new Assembly."},
+  {id:273,year:"2018",category:C[13],q:"1. No criminal proceedings against Governor during term.\n2. Emoluments/allowances cannot be diminished during term.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both are correct (Art 361(2), Art 158(4))."},
+  {id:274,year:"2016",category:C[13],q:"1. Chief Secretary appointed by Governor.\n2. Chief Secretary has a fixed tenure.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Selected by CM / State Govt; no fixed tenure."},
+  {id:275,year:"2015",category:C[13],q:"1. Legislative Council can be larger than half of Assembly.\n2. Governor nominates Chairman of Legislative Council.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Max 1/3 of Assembly (Art 171); Chairman elected by Council itself (Art 182)."},
+  {id:276,year:"2014",category:C[13],q:"Discretionary powers of Governor:\n1. Report for President's rule  2. Appointing Ministers  3. Reserving Bills for President  4. Rules of business",options:{a:"1 and 2 only",b:"1 and 3 only",c:"2, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"1 and 3 (Art 356, Art 200)."},
+  {id:277,year:"2013",category:C[13],q:"Which statement is correct?",options:{a:"Same person cannot be Governor for 2+ States",b:"HC Judges appointed by Governor",c:"No procedure laid down in Constitution for removal of a Governor",d:"UT CM appointed by Lt. Governor"},answer:"c",explanation:"Holds office during pleasure of President (Art 156(1))."},
+  {id:278,year:"2008",category:C[13],q:"1. Assembly max 450 members.\n2. Min age for MLA is 25 years.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Art 173(b)). Max Assembly size is 500 (Art 170(1))."},
+  {id:279,year:"1995",category:C[13],q:"State without a Legislative Council despite 7th Amendment (1956) providing for it:",options:{a:"Maharashtra",b:"Bihar",c:"Karnataka",d:"Madhya Pradesh"},answer:"d",explanation:"Madhya Pradesh (never constituted)."},
+  {id:280,year:"1995",category:C[13],q:"Art 156 (5-year term of Governor) implies:\nI. No Governor can be removed before term ends.  II. Cannot continue beyond 5 years.",options:{a:"I only",b:"II only",c:"Both I and II",d:"Neither I nor II"},answer:"d",explanation:"Pleasure of President allows early removal; proviso lets him continue till successor takes office."},
+
+  // Ch 15 (Q281-Q300)
+  {id:281,year:"2022",category:C[14],q:"1. Govt law officers & firms recognised as advocates; corporate lawyers & patent attorneys excluded.\n2. Bar Councils lay down rules for legal education & law college recognition.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (Section 7, Advocates Act 1961)."},
+  {id:282,year:"2021",category:C[14],q:"1. Judicial custody = locked up in police station, not jail.\n2. Police cannot interrogate during judicial custody without court approval.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (judicial custody = jail; police custody = lock-up)."},
+  {id:283,year:"2021",category:C[14],q:"1. Parole cannot be denied when prisoner makes sufficient case.\n2. State Govts have own Parole Rules.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (parole is discretionary, not a right)."},
+  {id:284,year:"2020",category:C[14],q:"Free legal services under Legal Services Authorities:\n1. Annual income < ₹1 lakh  2. Transgender < ₹2 lakh  3. OBC < ₹3 lakh  4. All Senior Citizens",options:{a:"1 and 2 only",b:"3 and 4 only",c:"2 and 3 only",d:"1 and 4 only"},answer:"a",explanation:"1 and 2 (Section 12, LSA Act 1987)."},
+  {id:285,year:"2016",category:C[14],q:"Gram Nyayalaya Act:\n1. Hear only civil cases, not criminal.  2. Allows local social activists as mediators/conciliators.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (hears both civil and criminal cases)."},
+  {id:286,year:"2013",category:C[14],q:"NALSA:\n1. Free legal services to weaker sections.\n2. Issues guidelines for State Legal Services Authorities.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct."},
+  {id:287,year:"2010",category:C[14],q:"Lok Adalats:",options:{a:"Pre-litigative only, not pending cases",b:"Civil only, not criminal",c:"Only serving/retired judicial officers",d:"None of the statements given above is correct"},answer:"d",explanation:"Handles pending & pre-litigative, civil & compoundable criminal, includes lawyers/social workers."},
+  {id:288,year:"2010",category:C[14],q:"Consumer Disputes Redressal at district level (NOT correct in 2010):",options:{a:"More than one District Forum allowed",b:"One member shall be a woman",c:"Entertains complaints up to Rs 50 lakh",d:"State Govt can file complaint"},answer:"c",explanation:"Under 1986 Act limit was ₹20 lakh (now ₹50 lakh under 2019 Act)."},
+  {id:289,year:"2009",disputed:true,category:C[14],q:"1. Lok Adalat award = decree of civil court, no appeal.\n2. Matrimonial/Family disputes not covered.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 (family disputes are routinely settled)."},
+  {id:290,year:"2009",category:C[14],q:"1. CAT set up under PM Lal Bahadur Shastri.\n2. Members from judicial and administrative streams.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 (set up in 1985 under Rajiv Gandhi)."},
+  {id:291,year:"2008",category:C[14],q:"How many High Courts have jurisdiction over more than one State (UTs excluded)?",options:{a:"2",b:"3",c:"4",d:"5"},answer:"b",explanation:"3 (Gauhati, Bombay, Punjab & Haryana)."},
+  {id:292,year:"2007",category:C[14],q:"1. Removal of HC judge same as SC judge.\n2. Retired permanent HC judge cannot plead in ANY court in India.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1. Under Art 220, can plead in SC and other HCs."},
+  {id:293,year:"2006",category:C[14],q:"A: Every State has a High Court in its territory.\nR: Constitution provides for a High Court in each State.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"d",explanation:"A is false (common HCs under Art 231). R is true (Art 214)."},
+  {id:294,year:"2006",category:C[14],q:"1. Retired permanent HC judge cannot plead anywhere except SC.\n2. 5 years judicial office required for HC judge.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Can also plead in other HCs; requires 10 years judicial office/advocate."},
+  {id:295,year:"2005",category:C[14],q:"1. 25 High Courts in India (in 2005).\n2. Punjab, Haryana & Chandigarh common HC.\n3. NCT Delhi has own HC.",options:{a:"2 and 3",b:"1 and 2",c:"1, 2 and 3",d:"3 only"},answer:"a",explanation:"2 and 3 (there were 21 HCs in 2005; 25 today)."},
+  {id:296,year:"2005",disputed:true,category:C[14],q:"Lok Adalats held for:\n1. Mobile cellular disputes  2. Motor accident cases  3. Pension cases",options:{a:"1 only",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three."},
+  {id:297,year:"2004",category:C[14],q:"1. Highest criminal court in district = Court of District & Sessions Judge.\n2. District Judges appointed by Governor consulting HC.\n3. 7 years standing advocate/pleader eligible.\n4. Death sentence confirmed by HC.",options:{a:"1 and 2",b:"2, 3 and 4",c:"1 and 3",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four statements are correct."},
+  {id:298,year:"2003",category:C[14],q:"High Court with jurisdiction over Andaman & Nicobar Islands:",options:{a:"Andhra Pradesh",b:"Calcutta",c:"Madras",d:"Orissa"},answer:"b",explanation:"Calcutta High Court (circuit bench at Port Blair)."},
+  {id:299,year:"2002",category:C[14],q:"Salaries and allowances of HC judges are charged on:",options:{a:"Consolidated Fund of India",b:"Consolidated Fund of the State",c:"Contingency Fund of India",d:"Contingency Fund of State"},answer:"b",explanation:"Article 202(3)(d). (Pensions are charged on Consolidated Fund of India.)"},
+  {id:300,year:"2001",disputed:true,category:C[14],q:"I. 18 HCs in country.  II. 3 cover >1 State.  III. No UT has own HC.  IV. Judges retire at 62.",options:{a:"I, II and IV",b:"II and III",c:"I and IV",d:"IV only"},answer:"a",explanation:"Disputed key (answer a): Position before Nov 2000 (21 by 2001; Delhi UT has own HC since 1966)."}
+];
+
+const STORAGE_KEY = 'upsc_polity_q1_300';
+let state = { answers: {}, marked: [], category: 'All', status: 'All', currentIndex: 0 };
+try {
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+  if (saved && typeof saved === 'object') {
+    state = {
+      answers: saved.answers || {},
+      marked: Array.isArray(saved.marked) ? saved.marked : [],
+      category: saved.category || 'All',
+      status: saved.status || 'All',
+      currentIndex: typeof saved.currentIndex === 'number' ? saved.currentIndex : 0
+    };
+  }
+} catch (_) {}
+
+let filteredQuestions = [];
+let pendingResetScope = null;
+let paletteCollapsed = false;
+
+function init() {
+  const select = document.getElementById('categorySelect');
+  C.forEach(cat => {
+    const count = questions.filter(q => q.category === cat).length;
+    const opt = document.createElement('option');
+    opt.value = cat;
+    opt.textContent = `${cat} (${count})`;
+    select.appendChild(opt);
+  });
+
+  if ([...select.options].some(o => o.value === state.category)) {
+    select.value = state.category;
+  } else {
+    state.category = 'All';
+    select.value = 'All';
+  }
+  const stSel = document.getElementById('statusSelect');
+  stSel.value = [...stSel.options].some(o => o.value === state.status) ? state.status : 'All';
+
+  applyFilter(false);
+  setupKeyboard();
+}
+
+function saveProgress() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+  const el = document.getElementById('saveStatus');
+  el.innerHTML = '<span class="save-dot"></span> Saved just now';
+  clearTimeout(window._saveTimer);
+  window._saveTimer = setTimeout(() => {
+    el.innerHTML = '<span class="save-dot"></span> Saved locally';
+  }, 1200);
+}
+
+function filterQuestions() {
+  state.category = document.getElementById('categorySelect').value;
+  state.status = document.getElementById('statusSelect').value;
+  state.currentIndex = 0;
+  applyFilter(true);
+}
+
+function resetFilters() {
+  document.getElementById('categorySelect').value = 'All';
+  document.getElementById('statusSelect').value = 'All';
+  filterQuestions();
+}
+
+function showMarkedOnly() {
+  document.getElementById('categorySelect').value = 'All';
+  document.getElementById('statusSelect').value = 'Marked';
+  filterQuestions();
+}
+
+function togglePalette() {
+  paletteCollapsed = !paletteCollapsed;
+  document.getElementById('palette-body').classList.toggle('hidden', paletteCollapsed);
+  document.getElementById('palette-toggle-btn').textContent = paletteCollapsed ? 'Show' : 'Hide';
+}
+
+function applyFilter(shouldSave) {
+  filteredQuestions = questions.filter(q => {
+    if (state.category !== 'All' && q.category !== state.category) return false;
+    const ans = state.answers[q.id];
+    const isMarked = state.marked.includes(q.id);
+    if (state.status === 'Attempted') return !!ans;
+    if (state.status === 'Unattempted') return !ans;
+    if (state.status === 'Correct') return !q.dropped && ans === q.answer;
+    if (state.status === 'Incorrect') return !q.dropped && !!ans && ans !== q.answer;
+    if (state.status === 'Marked') return isMarked;
+    return true;
+  });
+  if (state.currentIndex >= filteredQuestions.length) {
+    state.currentIndex = Math.max(0, filteredQuestions.length - 1);
+  }
+  if (shouldSave) saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function renderQuestion() {
+  const empty = document.getElementById('empty-state');
+  const active = document.getElementById('active-question');
+  if (filteredQuestions.length === 0) {
+    empty.classList.remove('hidden');
+    active.classList.add('hidden');
+    return;
+  }
+  empty.classList.add('hidden');
+  active.classList.remove('hidden');
+
+  const q = filteredQuestions[state.currentIndex];
+  const selected = state.answers[q.id];
+  const isMarked = state.marked.includes(q.id);
+
+  document.getElementById('q-category').textContent = q.category;
+  document.getElementById('q-year').textContent = `UPSC ${q.year}`;
+  document.getElementById('q-counter').textContent = `Q${q.id} (${state.currentIndex + 1} of ${filteredQuestions.length})`;
+  document.getElementById('q-text').textContent = q.q;
+
+  document.getElementById('q-provisional').classList.toggle('hidden', !q.provisional);
+  document.getElementById('q-disputed').classList.toggle('hidden', !q.disputed);
+  document.getElementById('q-dropped').classList.toggle('hidden', !q.dropped);
+  document.getElementById('q-review-badge').classList.toggle('hidden', !isMarked);
+
+  const btnReview = document.getElementById('btn-review');
+  if (isMarked) {
+    btnReview.classList.add('is-marked');
+    btnReview.innerHTML = '&#9733; Unmark Review';
+  } else {
+    btnReview.classList.remove('is-marked');
+    btnReview.innerHTML = '&#9734; Mark for Review';
+  }
+
+  const optWrap = document.getElementById('options-container');
+  optWrap.innerHTML = '';
+
+  ['a', 'b', 'c', 'd'].forEach(key => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    if (selected) {
+      btn.disabled = true;
+      if (!q.dropped && key === q.answer) btn.classList.add('correct');
+      else if (!q.dropped && key === selected && key !== q.answer) btn.classList.add('wrong');
+      else if (q.dropped && key === selected) btn.classList.add('wrong');
+      else btn.classList.add('dimmed');
+    } else {
+      btn.onclick = () => selectAnswer(q.id, key);
+    }
+    btn.innerHTML = `<span class="opt-key">${key}</span><span>${q.options[key]}</span>`;
+    optWrap.appendChild(btn);
+  });
+
+  const banner = document.getElementById('feedback-banner');
+  const expBox = document.getElementById('explanation-box');
+  const expText = document.getElementById('explanation-text');
+  const btnClear = document.getElementById('btn-clear');
+
+  if (selected) {
+    btnClear.disabled = false;
+    banner.classList.remove('hidden', 'ok', 'bad', 'drop');
+    if (q.dropped) {
+      banner.classList.add('drop');
+      banner.innerHTML = `&#9888; Dropped by UPSC from its final key.`;
+    } else if (selected === q.answer) {
+      banner.classList.add('ok');
+      banner.innerHTML = `&#10004; Correct! Option (${q.answer.toUpperCase()}) is the right answer.`;
+    } else {
+      banner.classList.add('bad');
+      banner.innerHTML = `&#10006; Incorrect. You chose (${selected.toUpperCase()}). Correct answer: (${q.answer.toUpperCase()}) ${q.options[q.answer]}`;
+    }
+    expText.textContent = q.explanation;
+    expBox.classList.remove('hidden');
+  } else {
+    btnClear.disabled = true;
+    banner.classList.add('hidden');
+    expBox.classList.add('hidden');
+  }
+
+  document.getElementById('btn-prev').disabled = state.currentIndex === 0;
+  document.getElementById('btn-next').disabled = state.currentIndex === filteredQuestions.length - 1;
+}
+
+function selectAnswer(qId, key) {
+  state.answers[qId] = key;
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function toggleMarkReview() {
+  const q = filteredQuestions[state.currentIndex];
+  if (!q) return;
+  const idx = state.marked.indexOf(q.id);
+  if (idx > -1) state.marked.splice(idx, 1);
+  else state.marked.push(q.id);
+  saveProgress();
+  if (state.status === 'Marked') applyFilter(false);
+  else {
+    renderQuestion();
+    renderPalette();
+    updateStats();
+  }
+}
+
+function clearCurrentOption() {
+  const q = filteredQuestions[state.currentIndex];
+  if (!q || !state.answers[q.id]) return;
+  delete state.answers[q.id];
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function prevQuestion() {
+  if (state.currentIndex > 0) {
+    state.currentIndex--;
+    saveProgress();
+    renderQuestion();
+    renderPalette();
+  }
+}
+
+function nextQuestion() {
+  if (state.currentIndex < filteredQuestions.length - 1) {
+    state.currentIndex++;
+    saveProgress();
+    renderQuestion();
+    renderPalette();
+  }
+}
+
+function jumpTo(idx) {
+  state.currentIndex = idx;
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderPalette() {
+  const container = document.getElementById('palette-container');
+  container.innerHTML = '';
+  filteredQuestions.forEach((q, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'pal-btn';
+    const ans = state.answers[q.id];
+    if (ans) {
+      if (q.dropped) btn.classList.add('p-drop');
+      else btn.classList.add(ans === q.answer ? 'p-ok' : 'p-bad');
+    }
+    if (state.marked.includes(q.id)) btn.classList.add('p-marked');
+    if (idx === state.currentIndex) btn.classList.add('p-active');
+    btn.textContent = q.id;
+    btn.title = `Q${q.id} (UPSC ${q.year})${state.marked.includes(q.id) ? ' — Marked for Review' : ''}`;
+    btn.onclick = () => jumpTo(idx);
+    container.appendChild(btn);
+  });
+}
+
+function updateStats() {
+  let answered = 0, correct = 0, wrong = 0, marked = 0;
+  filteredQuestions.forEach(q => {
+    const ans = state.answers[q.id];
+    if (ans) {
+      answered++;
+      if (!q.dropped) {
+        if (ans === q.answer) correct++;
+        else wrong++;
+      }
+    }
+    if (state.marked.includes(q.id)) marked++;
+  });
+  const graded = correct + wrong;
+  const acc = graded > 0 ? Math.round((correct / graded) * 100) : 0;
+  document.getElementById('stat-total').textContent = filteredQuestions.length;
+  document.getElementById('stat-answered').textContent = `${answered}/${filteredQuestions.length}`;
+  document.getElementById('stat-correct').textContent = correct;
+  document.getElementById('stat-wrong').textContent = wrong;
+  document.getElementById('stat-marked').textContent = marked;
+  document.getElementById('stat-accuracy').textContent = `${acc}%`;
+}
+
+function renderAnalysis() {
+  let total = questions.length, attempted = 0, correct = 0, wrong = 0, marked = state.marked.length;
+  const map = {};
+  C.forEach(c => { map[c] = { total: 0, attempted: 0, correct: 0, wrong: 0, marked: 0 }; });
+
+  questions.forEach(q => {
+    map[q.category].total++;
+    const ans = state.answers[q.id];
+    if (ans) {
+      attempted++;
+      map[q.category].attempted++;
+      if (!q.dropped) {
+        if (ans === q.answer) { correct++; map[q.category].correct++; }
+        else { wrong++; map[q.category].wrong++; }
+      }
+    }
+    if (state.marked.includes(q.id)) map[q.category].marked++;
+  });
+
+  const graded = correct + wrong;
+  document.getElementById('an-total').textContent = total;
+  document.getElementById('an-attempted').textContent = attempted;
+  document.getElementById('an-correct').textContent = correct;
+  document.getElementById('an-wrong').textContent = wrong;
+  document.getElementById('an-marked').textContent = marked;
+  document.getElementById('an-accuracy').textContent = `${graded > 0 ? Math.round((correct / graded) * 100) : 0}%`;
+
+  const tbody = document.getElementById('analysis-body');
+  tbody.innerHTML = '';
+
+  C.forEach(cat => {
+    const d = map[cat];
+    const g = d.correct + d.wrong;
+    const acc = g > 0 ? Math.round((d.correct / g) * 100) : 0;
+    const prog = d.total > 0 ? Math.round((d.attempted / d.total) * 100) : 0;
+    const color = d.attempted === 0 ? '#cbd5e1' : acc >= 70 ? '#10b981' : acc >= 40 ? '#f59e0b' : '#ef4444';
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><strong>${cat}</strong></td>
+      <td class="center">${d.total}</td>
+      <td class="center">${d.attempted}</td>
+      <td class="center" style="color:var(--green-600);font-weight:700;">${d.correct}</td>
+      <td class="center" style="color:var(--red-600);font-weight:700;">${d.wrong}</td>
+      <td class="center" style="color:var(--purple-600);font-weight:700;">${d.marked}</td>
+      <td class="center" style="font-weight:800;">${acc}%</td>
+      <td>
+        <div class="prog-track"><div class="prog-fill" style="width:${prog}%;background:${color};"></div></div>
+        <div style="font-size:0.7rem;color:var(--muted);margin-top:2px;">${prog}% completed</div>
+      </td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+function switchTab(tab) {
+  const isQuiz = tab === 'quiz';
+  document.getElementById('section-quiz').classList.toggle('hidden', !isQuiz);
+  document.getElementById('section-analysis').classList.toggle('hidden', isQuiz);
+  document.getElementById('tab-quiz').classList.toggle('active', isQuiz);
+  document.getElementById('tab-analysis').classList.toggle('active', !isQuiz);
+  if (!isQuiz) renderAnalysis();
+}
+
+function openResetModal(scope) {
+  pendingResetScope = scope;
+  const title = document.getElementById('modalTitle');
+  const msg = document.getElementById('modalMessage');
+  if (scope === 'category' && state.category !== 'All') {
+    title.textContent = 'Reattempt Selected Chapter?';
+    msg.textContent = `This will clear all saved answers and review marks in "${state.category}" so you can practice it again from scratch.`;
+  } else {
+    pendingResetScope = 'all';
+    title.textContent = 'Reattempt Full Quiz?';
+    msg.textContent = 'This will clear all 300 saved answers and review marks (Q1–Q300) and reset your progress to Q1.';
+  }
+  document.getElementById('resetModal').classList.remove('hidden');
+}
+
+function closeResetModal() {
+  document.getElementById('resetModal').classList.add('hidden');
+  pendingResetScope = null;
+}
+
+function confirmReset() {
+  if (pendingResetScope === 'category' && state.category !== 'All') {
+    const ids = questions.filter(q => q.category === state.category).map(q => q.id);
+    ids.forEach(id => { delete state.answers[id]; });
+    state.marked = state.marked.filter(id => !ids.includes(id));
+  } else {
+    state.answers = {};
+    state.marked = [];
+  }
+  state.currentIndex = 0;
+  applyFilter(true);
+  if (!document.getElementById('section-analysis').classList.contains('hidden')) {
+    renderAnalysis();
+  }
+  closeResetModal();
+}
+
+function setupKeyboard() {
+  const numMap = { '1': 'a', '2': 'b', '3': 'c', '4': 'd' };
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('section-quiz').classList.contains('hidden')) return;
+    if (!document.getElementById('resetModal').classList.contains('hidden')) return;
+    if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
+
+    const k = e.key.toLowerCase();
+    if (k === 'arrowright') nextQuestion();
+    else if (k === 'arrowleft') prevQuestion();
+    else if (k === 'm') toggleMarkReview();
+    else if (numMap[k] || ['a', 'b', 'c', 'd'].includes(k)) {
+      const choice = numMap[k] || k;
+      const q = filteredQuestions[state.currentIndex];
+      if (q && !state.answers[q.id]) selectAnswer(q.id, choice);
+    }
+  });
+}
+
+window.onload = init;
+</script>
+</body>
+</html>
